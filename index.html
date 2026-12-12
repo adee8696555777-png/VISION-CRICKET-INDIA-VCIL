@@ -10,7 +10,7 @@
      https://vcil.vercel.app below with it.
      ===================================================================== -->
 <title>Vision Cricket India League (VCIL) | Veterans Cricket 40+, 50+, 60+ | Jaipur</title>
-<meta name="description" content="Vision Cricket India League (VCIL): No Politics. No Egos. Only Fair Cricket. Veterans' cricket for 40+, 50+ and 60+ in Jaipur. 50+ T20 Season 1 on 13–15 November 2026 in Jaipur.">
+<meta name="description" content="Vision Cricket India League (VCIL): No Politics. No Egos. Only Fair Cricket. Veterans' cricket for 40+, 50+ and 60+ in Jaipur. See the 17–21 December fixtures, watch Season 1 replays and register for the 60+ tournament in January 2027.">
 <link rel="canonical" href="https://vcil.vercel.app/">
 <meta name="theme-color" content="#071739">
 
@@ -100,31 +100,49 @@
     },
     {
       "@type": "SportsEvent",
-      "name": "VCIL 50+ Pink Ball Tournament (40 overs)",
+      "name": "VCIL Season 2 – National 50+ Veterans Tournament (40 overs)",
       "sport": "Cricket",
       "startDate": "2026-12-17",
       "endDate": "2026-12-21",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": [
-        {
-          "@type": "Place",
-          "name": "Soni Cricket Stadium",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Jaipur",
-            "addressCountry": "IN"
+          {
+            "@type": "Place",
+            "name": "TAILOR Ground",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Jaipur",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "Place",
+            "name": "Signature Ground",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Jaipur",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "Place",
+            "name": "Ranveer Cricket Ground",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Jaipur",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "Place",
+            "name": "Sony Cricket Ground",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Jaipur",
+              "addressCountry": "IN"
+            }
           }
-        },
-        {
-          "@type": "Place",
-          "name": "Ranveer Singh Cricket Ground",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Jaipur",
-            "addressCountry": "IN"
-          }
-        }
       ],
       "organizer": {
         "@id": "https://vcil.vercel.app/#org"
@@ -132,7 +150,7 @@
     },
     {
       "@type": "SportsEvent",
-      "name": "VCIL 60+ Pink Ball Tournament (40 overs)",
+      "name": "VCIL Season 3 – 60+ Pink Ball Tournament (40 overs)",
       "sport": "Cricket",
       "startDate": "2027-01-09",
       "endDate": "2027-01-12",
@@ -1146,6 +1164,64 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 @media(min-width:1200px) and (max-width:1350px){.nav-main{display:none;}.tabbar{display:block;}.site-header{position:relative;}html{scroll-padding-top:96px;}}
 .founder-photo img {object-position:center 25%;}
 
+  /* Tournament navigation and match days */
+  .nav-main a { font-size: 1rem; padding-inline: .4rem; letter-spacing: .01em; }
+  .tabbar.seven a { padding-inline: .4rem; }
+  .season-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; margin-top: 1rem; }
+  .season-links a { padding-block: .55rem; color: var(--gold); font-weight: 700; text-underline-offset: .25em; }
+  .season-links a:hover { color: white; }
+  .match-days { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+  .match-day { overflow: hidden; }
+  .match-day h3 { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem; padding: .7rem 1rem; font-size: 1.45rem; background: var(--gold); color: var(--navy); }
+  .match-day h3 span { font: 700 .92rem var(--font-body); }
+  .fixture-pair { padding: .9rem 1rem; }
+  .fixture-pair + .fixture-pair { border-top: 1px solid var(--line); }
+  .fixture-pair p { margin: 0; font: 700 1.3rem/1.18 var(--font-display); color: var(--navy); }
+  .fixture-pair p span { color: var(--red-dark); font-size: .9em; }
+  .fixture-pair small { display: block; color: var(--muted); margin-top: .25rem; font-size: .98rem; }
+
+  /* Season photos, match replays and news reports */
+  .season-photos, .press-grid, .broadcast-grid { display: grid; gap: clamp(.65rem, 1.6vw, 1.25rem); list-style: none; }
+  .season-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .season-photos .g-item { aspect-ratio: 3 / 2; }
+  .broadcast-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+  .broadcast { overflow: hidden; display: flex; flex-direction: column; }
+  .broadcast .video-body { flex: 1; align-items: start; justify-content: start; flex-direction: column; gap: .4rem; }
+  .broadcast small { color: var(--red-dark); font-weight: 700; }
+  .broadcast h3 { color: var(--navy); line-height: 1.15; }
+  .broadcast .video-body a { margin-top: auto; padding-top: .5rem; color: var(--navy-700); font-weight: 700; text-underline-offset: .2em; }
+  .report-image { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+  .report-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .press-heading { margin: 1.5rem 0 .9rem; font-size: 1.7rem; color: var(--gold); }
+  .press-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  .press-item { display: flex; flex-direction: column; height: 100%; text-decoration: none; overflow: hidden; }
+  .press-item img { width: 100%; height: 15rem; object-fit: contain; background: #e6eaf1; }
+  .press-item span { padding: .85rem 1rem; font: 700 1.24rem/1.2 var(--font-display); color: var(--navy); }
+  .press-item:hover span { color: var(--red-dark); text-decoration: underline; }
+  .lb-inner { grid-template: minmax(0, 1fr) / minmax(0, 1fr); padding: 4.8rem 1rem; }
+  .lb-full { position: absolute; top: 1.7rem; left: 1rem; color: white; font-weight: 700; }
+  .lb-full:hover { color: var(--gold); }
+  @media (max-width: 700px) {
+    .lb-prev, .lb-next { top: auto; bottom: .7rem; transform: none; }
+    .lb-count { bottom: 1.5rem; pointer-events: none; }
+    .season-links { gap: .35rem 1rem; font-size: .92rem; }
+    #gallery .subnav, #media-coverage .subnav { flex-wrap: wrap; mask-image: none; }
+    #gallery .subnav a, #media-coverage .subnav a { padding-inline: .7rem; }
+  }
+  @media (min-width: 850px) {
+    .season-photos { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .season-photos li { grid-column: span 2; }
+    .season-photos li:nth-child(-n+2), .season-photos li:nth-last-child(-n+2) { grid-column: span 3; }
+  }
+  @media (max-width: 540px) {
+    .season-photos { grid-template-columns: minmax(0, 1fr); }
+    .match-day h3 { font-size: 1.25rem; }
+    .fixture-pair p { font-size: 1.16rem; }
+  }
+  .yt-play { background: var(--navy) url('images/vcil-2026/dsc08599-sm.webp') center / cover; }
+  .yt-play img { background-color: var(--navy); }
+  .report-image { flex: 0 0 auto; }
+
 </style>
 </head>
 <body class="no-js">
@@ -1187,7 +1263,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
      ===================================================================== -->
 <div class="topstrip">
   <div class="wrap">
-    <a class="next-up" href="#events" id="next-up"><b>Next up</b><span id="next-up-text">50+ T20 Season 1 &middot; 13&ndash;15 November 2026 &middot; Jaipur</span></a>
+    <a class="next-up" href="#events" id="next-up"><b>Next up</b><span id="next-up-text">Season 2 &middot; 50+ National Tournament &middot; 17&ndash;21 December 2026 &middot; Jaipur</span></a>
     <div class="topstrip-links">
       <a href="#" data-action="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>+91 86965 55777</a>
       <a href="#" data-action="whatsapp" data-msg="Hello VCIL, I'd like to know more about the league."><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
@@ -1209,6 +1285,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <li><a href="#tournament" data-tab="tournament">Tournament</a></li>
         <li><a href="#sponsorship" data-tab="sponsorship">Sponsorship</a></li>
         <li><a href="#gallery" data-tab="gallery">Gallery</a></li>
+          <li><a href="#media-coverage" data-tab="media-coverage">Media Coverage</a></li>
         <li><a href="#contact" data-tab="contact">Contact Us</a></li>
         <li><a href="#register" data-tab="register">Registration &amp; Fees</a></li>
         <li><a href="#shop" data-tab="shop">VCIL Shop</a></li>
@@ -1225,6 +1302,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     <li><a href="#tournament" data-tab="tournament"><svg aria-hidden="true"><use href="#t-cup"/></svg><span>Tournament</span></a></li>
     <li><a href="#sponsorship" data-tab="sponsorship"><svg aria-hidden="true"><use href="#t-hand"/></svg><span>Sponsorship</span></a></li>
     <li><a href="#gallery" data-tab="gallery"><svg aria-hidden="true"><use href="#t-cam"/></svg><span>Gallery</span></a></li>
+      <li><a href="#media-coverage" data-tab="media-coverage" aria-label="Media Coverage"><svg aria-hidden="true"><use href="#i-yt"/></svg><span>Media</span></a></li>
     <li><a href="#contact" data-tab="contact"><svg aria-hidden="true"><use href="#t-contact"/></svg><span>Contact Us</span></a></li>
     <li><a href="#register" data-tab="register"><svg aria-hidden="true"><use href="#t-form"/></svg><span>Registration &amp; Fees</span></a></li>
     <li><a href="#shop" data-tab="shop"><svg aria-hidden="true"><use href="#i-shirt"/></svg><span>VCIL Shop</span></a></li>
@@ -1257,16 +1335,16 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         </div>
         <p class="hero-lead">A cricket family for veterans in the 40+, 50+ and 60+ categories, based in Jaipur.</p>
         <div class="btn-row">
-          <a class="btn btn-red" href="#register">Registration &amp; Fees</a>
-          <a class="btn btn-ghost" href="#schedule">View schedule</a>
+          <a class="btn btn-red" href="#register">60+ registration</a>
+          <a class="btn btn-ghost" href="#sched-dec">December fixtures</a>
         </div>
       </div>
 
       <div class="hero-side">
         <p class="tagline">No Politics. No Egos. Only Fair Cricket.</p>
         <div class="scoreboard" aria-labelledby="cd-title">
-          <p class="scoreboard-title" id="cd-title">50+ T20 Season 1 starts in</p>
-          <p class="visually-hidden" id="cd-sr">50+ T20 Season 1 starts on 13 November 2026 in Jaipur.</p>
+          <p class="scoreboard-title" id="cd-title">Season 2 starts in</p>
+          <p class="visually-hidden" id="cd-sr">Season 2 starts on 17 December 2026 in Jaipur.</p>
           <div class="scoreboard-grid" id="countdown" aria-hidden="true">
             <div class="tile"><span class="tile-num" data-cd="days">--</span><span class="tile-label">Days</span></div>
             <div class="tile"><span class="tile-num" data-cd="hours">--</span><span class="tile-label">Hours</span></div>
@@ -1274,7 +1352,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
             <div class="tile"><span class="tile-num" data-cd="secs">--</span><span class="tile-label">Seconds</span></div>
           </div>
           <p class="scoreboard-live" id="countdown-live" hidden>Live now</p>
-          <p class="scoreboard-foot" id="cd-foot">First ball: Friday 13 November 2026, Jaipur.</p>
+          <p class="scoreboard-foot" id="cd-foot">First ball: Thursday 17 December 2026, Jaipur.</p>
         </div>
       </div>
     </div>
@@ -1291,7 +1369,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
           <div class="fx-body">
             <h3>50+ T20 Season 1</h3>
             <span class="fx-meta">T20 &middot; 5 teams &middot; 2 grounds, Jaipur</span>
-            <span class="fx-foot"><span class="status" data-status="t20">Upcoming</span><span class="status closed">Registration closed</span></span>
+            <span class="fx-foot"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span>
           </div>
         </a>
       </li>
@@ -1299,9 +1377,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <a class="fx pink" href="#ev-dec">
           <div class="fx-date"><span class="d">17&ndash;21</span><span class="m">Dec</span><span class="y">2026</span></div>
           <div class="fx-body">
-            <h3>50+ 40-Overs Pink Ball</h3>
-            <span class="fx-meta">40 overs &middot; 5 teams &middot; 2 stadiums, Jaipur</span>
-            <span class="fx-foot"><span class="status" data-status="dec">Upcoming</span><span class="status open">Registration open</span></span>
+            <h3>Season 2 &middot; 50+ National</h3>
+            <span class="fx-meta">40 overs &middot; 4 teams &middot; 4 grounds, Jaipur</span>
+            <span class="fx-foot"><span class="status" data-status="dec">Upcoming</span><span class="status closed" data-registration="dec">Registration closed</span></span>
           </div>
         </a>
       </li>
@@ -1309,9 +1387,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <a class="fx pink" href="#ev-jan">
           <div class="fx-date"><span class="d">9&ndash;12</span><span class="m">Jan</span><span class="y">2027</span></div>
           <div class="fx-body">
-            <h3>60+ 40-Overs Pink Ball</h3>
-            <span class="fx-meta">40 overs &middot; 4 teams &middot; 3 stadiums, Jaipur</span>
-            <span class="fx-foot"><span class="status" data-status="jan">Upcoming</span><span class="status open">Registration open</span></span>
+            <h3>Season 3 &middot; 60+ Pink Ball</h3>
+            <span class="fx-meta">40 overs &middot; Jaipur</span>
+            <span class="fx-foot"><span class="status" data-status="jan">Upcoming</span><span class="status open" data-registration="jan">Registration open</span></span>
           </div>
         </a>
       </li>
@@ -1324,6 +1402,11 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
       <li class="stat glass"><span class="stat-num"><span data-count="3">3</span></span><span class="stat-label">Age categories: 40+, 50+, 60+</span></li>
       <li class="stat glass"><span class="stat-num">2026</span><span class="stat-label">Founded in Jaipur</span></li>
     </ul>
+      <nav class="season-links" aria-label="Season 1 highlights">
+        <a href="#photos">Season 1 photos</a>
+        <a href="#replays">Match replays</a>
+        <a href="#media-coverage">Media coverage</a>
+      </nav>
   </div>
 
   <!-- Founder: photo, message, mission and vision together -->
@@ -1415,7 +1498,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
       <div class="acc-tools"><button class="acc-all" type="button" data-acc-all>Open all</button></div>
       <div class="acc-list">
         <details class="acc card ev" id="ev-nov">
-          <summary><span class="sum-text">50+ T20 Season 1<small>13&ndash;15 November 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="t20">Upcoming</span><span class="status closed">Registration closed</span></span></span></summary>
+          <summary><span class="sum-text">50+ T20 Season 1<small>13&ndash;15 November 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span></span></summary>
           <div class="acc-body">
             <dl class="facts">
               <dt>Category</dt><dd>50+</dd>
@@ -1425,8 +1508,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
               <dt>Hotel</dt><dd>Kalwad Hill Resorts</dd>
               <dt>Registration</dt><dd><strong>Closed.</strong> All registrations are done.</dd>
             </dl>
-            <p class="event-extra">Every match live on YouTube with two cameras</p>
+              <p class="event-extra">Garuda Bengaluru won the Season 1 title in Jaipur.</p>
             <div class="btn-row">
+                <a class="btn btn-red" href="#replays">Watch replays</a>
               <a class="btn btn-outline" href="#sched-nov">Fixtures</a>
               <a class="btn btn-outline" href="#players">Meet the players</a>
               <a class="btn btn-outline" href="#fees">What's included</a>
@@ -1436,24 +1520,24 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         </details>
 
         <details class="acc card ev pink" id="ev-dec">
-          <summary><span class="sum-text">50+ 40-Overs Pink Ball Tournament<small>17&ndash;21 December 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="dec">Upcoming</span><span class="status open">Registration open</span></span></span></summary>
+          <summary><span class="sum-text">Season 2 – National 50+ Veterans Tournament<small>40 overs &middot; 17&ndash;21 December 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="dec">Upcoming</span><span class="status closed" data-registration="dec">Registration closed</span></span></span></summary>
           <div class="acc-body">
             <dl class="facts">
               <dt>Category</dt><dd>50+</dd>
               <dt>Format</dt><dd>40 overs a side, pink ball</dd>
-              <dt>Venues</dt><dd><a class="venue" href="https://www.google.com/maps/search/?api=1&amp;query=Soni+Cricket+Stadium+Jaipur" target="_blank" rel="noopener">Soni Cricket Stadium</a> and <a class="venue" href="https://www.google.com/maps/search/?api=1&amp;query=Ranveer+Singh+Cricket+Ground+Jaipur" target="_blank" rel="noopener">Ranveer Singh Cricket Ground</a>, Jaipur</dd>
-              <dt>Teams</dt><dd>Western Warriors, Jharkhand Warriors, Karnataka Warriors, Rajasthan Warriors, Rest of India Warriors</dd>
+                <dt>Venues</dt><dd>TAILOR Ground, Signature Ground, Ranveer Cricket Ground, Sony Cricket Ground, Jaipur</dd>
+                <dt>Teams</dt><dd>Western Warriors, Karnataka, Rajasthan Veterans, Jharkhand Warriors</dd>
             </dl>
             <p class="event-extra"><strong>19 December:</strong> One-day local Jaipur city tour. Entry fees, tolls and food on the tour are self-paid.</p>
             <div class="btn-row">
-              <a class="btn btn-red" href="#" data-action="gform" data-tour="dec">Player Registration Form</a>
+                <a class="btn btn-red" href="#sched-dec">December fixtures</a>
               <a class="btn btn-outline" href="#fees">What's included</a>
             </div>
           </div>
         </details>
 
         <details class="acc card ev pink" id="ev-jan">
-          <summary><span class="sum-text">60+ 40-Overs Pink Ball Tournament<small>9&ndash;12 January 2027 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="jan">Upcoming</span><span class="status open">Registration open</span></span></span></summary>
+          <summary><span class="sum-text">Season 3 – 60+ Pink Ball Tournament<small>40 overs &middot; 9&ndash;12 January 2027 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="jan">Upcoming</span><span class="status open" data-registration="jan">Registration open</span></span></span></summary>
           <div class="acc-body">
             <dl class="facts">
               <dt>Category</dt><dd>60+</dd>
@@ -1463,7 +1547,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
             </dl>
             <p class="event-extra"><strong>11 January:</strong> Local city tour. Enjoy with friends.</p>
             <div class="btn-row">
-              <a class="btn btn-red" href="#" data-action="gform" data-tour="jan">Player Registration Form</a>
+              <a class="btn btn-red" href="#" data-action="gform" data-tour="jan">Register for 60+</a>
               <a class="btn btn-outline" href="#fees">What's included</a>
               <a class="btn btn-outline" href="documents/rules-60plus-pink-ball.pdf" target="_blank" rel="noopener">Rules (PDF)</a>
             </div>
@@ -1473,12 +1557,73 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     </div>
   </div>
 
-  <!-- Schedule: November in full; December and January later -->
+    <!-- Schedule and tournament posters -->
   <div class="block" id="schedule">
     <div class="wrap">
       <div class="block-head"><div><h2>Schedule &amp; Fixtures</h2><span class="seam" aria-hidden="true"></span></div></div>
       <div class="acc-list">
-        <details class="acc glass" id="sched-nov" open>
+        <details class="acc glass" id="sched-dec" open>
+          <summary><span class="sum-text">Season 2 Fixtures &mdash; December 2026<small>National 50+ Veterans Tournament &middot; 40 overs &middot; Jaipur</small></span></summary>
+          <div class="acc-body">
+            <div class="match-days">
+              <section class="match-day card">
+                <h3><time datetime="2026-12-17">17 December</time> <span>Thursday</span></h3>
+                <div class="fixture-pair">
+                  <p>Western Warriors <span>vs</span> Rajasthan Veterans</p>
+                  <small>TAILOR Ground</small>
+                </div>
+                <div class="fixture-pair">
+                  <p>Karnataka <span>vs</span> Jharkhand Warriors</p>
+                  <small>Signature Ground</small>
+                </div>
+              </section>
+              <section class="match-day card">
+                <h3><time datetime="2026-12-18">18 December</time> <span>Friday</span></h3>
+                <div class="fixture-pair">
+                  <p>Karnataka <span>vs</span> Western Warriors</p>
+                  <small>TAILOR Ground</small>
+                </div>
+                <div class="fixture-pair">
+                  <p>Rajasthan Veterans <span>vs</span> Jharkhand Warriors</p>
+                  <small>Signature Ground</small>
+                </div>
+              </section>
+              <section class="match-day card">
+                <h3><time datetime="2026-12-20">20 December</time> <span>Sunday</span></h3>
+                <div class="fixture-pair">
+                  <p>Western Warriors <span>vs</span> Jharkhand Warriors</p>
+                  <small>Ranveer Cricket Ground</small>
+                </div>
+                <div class="fixture-pair">
+                  <p>Rajasthan Veterans <span>vs</span> Karnataka</p>
+                  <small>Sony Cricket Ground</small>
+                </div>
+              </section>
+              <section class="match-day card">
+                <h3><time datetime="2026-12-21">21 December</time> <span>Monday</span></h3>
+                <div class="fixture-pair">
+                  <p>1st place <span>vs</span> 2nd place</p>
+                  <small>TAILOR Ground</small>
+                </div>
+                <div class="fixture-pair">
+                  <p>3rd place <span>vs</span> 4th place</p>
+                  <small>Signature Ground</small>
+                </div>
+              </section>
+            </div>
+            <div class="poster-card">
+              <a class="poster-thumb" href="images/vcil-2026/fixtures-december.jpg" data-lb="december" aria-label="View the December fixtures poster">
+                <img src="images/vcil-2026/fixtures-december.jpg" alt="Season 2 fixtures in Jaipur, 17 to 21 December 2026" width="1024" height="1536" loading="lazy">
+              </a>
+              <div>
+                <h3>December fixtures poster</h3>
+                <p>League standings decide the two matches on 21 December.</p>
+                <a class="btn btn-red" href="images/vcil-2026/fixtures-december.jpg" download="VCIL-December-2026-Fixtures.jpg">Download poster</a>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="acc glass" id="sched-nov">
           <summary><span class="sum-text">Season 1 Fixtures &mdash; November 2026<small>50+ T20 &middot; 13&ndash;15 November 2026 &middot; Jaipur</small></span></summary>
           <div class="acc-body">
             <div class="fx-meta-row">
@@ -1511,13 +1656,14 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         </details>
       </div>
       <div class="upcoming glass">
-        <h3>Our upcoming tournaments in December and January</h3>
-        <p>Fixtures for the <strong>50+ 40-Overs Pink Ball Tournament</strong> (17&ndash;21 December 2026) and the <strong>60+ 40-Overs Pink Ball Tournament</strong> (9&ndash;12 January 2027) will be published here closer to the dates.</p>
+          <h3>Season 3 &middot; 60+ Pink Ball Tournament</h3>
+          <p>9&ndash;12 January 2027 in Jaipur. Fixtures will be announced here.</p>
+          <a class="btn btn-ghost" href="#ev-jan">Season 3 details</a>
       </div>
     </div>
   </div>
 
-  <!-- Teams & captains (unchanged) -->
+    <!-- Teams and captains -->
   <div class="block" id="teams">
     <div class="wrap">
       <div class="block-head"><div><h2>Teams &amp; Captains</h2><span class="seam" aria-hidden="true"></span><p>Tap a tournament to see its teams. Tap a poster to see it full size.</p></div></div>
@@ -1557,20 +1703,20 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         </details>
 
         <details class="acc glass">
-          <summary><span class="sum-text">50+ 40-Overs Pink Ball Tournament<small>December 2026 &middot; 5 teams</small></span></summary>
+          <summary><span class="sum-text">Season 2 – National 50+ Veterans Tournament<small>December 2026 &middot; 4 teams</small></span></summary>
           <div class="acc-body">
             <ul class="place-grid">
               <li class="place-card glass"><strong>Western Warriors</strong><span>Mumbai</span></li>
               <li class="place-card glass"><strong>Jharkhand Warriors</strong><span>Jharkhand</span></li>
-              <li class="place-card glass"><strong>Karnataka Warriors</strong><span>Karnataka</span></li>
-              <li class="place-card glass"><strong>Rajasthan Warriors</strong><span>Rajasthan</span></li>
-              <li class="place-card glass"><strong>Rest of India Warriors</strong><span>India</span></li>
+              <li class="place-card glass"><strong>Karnataka</strong><span>Karnataka</span></li>
+              <li class="place-card glass"><strong>Rajasthan Veterans</strong><span>Rajasthan</span></li>
+
             </ul>
           </div>
         </details>
 
         <details class="acc glass">
-          <summary><span class="sum-text">60+ 40-Overs Pink Ball Tournament<small>January 2027 &middot; 3 teams</small></span></summary>
+          <summary><span class="sum-text">Season 3 – 60+ Pink Ball Tournament<small>January 2027 &middot; 3 teams</small></span></summary>
           <div class="acc-body">
             <ul class="place-grid">
               <li class="place-card glass"><strong>United Masters</strong><span>Bengaluru</span></li>
@@ -1665,7 +1811,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     <div class="wrap">
       <p class="crumbs"><a href="#home">Home</a><span aria-hidden="true">/</span><span>Registration &amp; Fees</span></p>
       <h1 id="register-title">Registration &amp; Fees</h1>
-      <p class="lead">Register with the Player Registration Form. Registration is free for the first year.</p>
+      <p class="lead">Season 3 is open to players aged 60 and over. Registration is free for the first year.</p>
       <nav class="subnav" aria-label="On this page">
         <a href="#how-to-register">How to register</a>
         <a href="#fees">What's included</a>
@@ -1677,15 +1823,15 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 
   <div class="block" id="how-to-register">
     <div class="wrap">
-      <div class="notice"><strong>50+ T20 Season 1 (November):</strong> registration is closed. All registrations are done.</div>
+        <div class="notice"><strong>Season 3 &middot; 60+ only</strong> &mdash; 9&ndash;12 January 2027, Jaipur. Registration is closed for Seasons 1 and 2.</div>
       <ol class="steps">
-        <li><div><strong>Open the Player Registration Form</strong><span>Tap the red button below. Upload your ID card inside the form.</span></div></li>
+        <li><div><strong>Open the Player Registration Form</strong><span>Select 60+ on the league form and upload your ID card.</span></div></li>
         <li><div><strong>Fill in your details</strong><span>Complete the form and send it.</span></div></li>
         <li><div><strong>Get confirmation from VCIL</strong><span>Our team sends you an approval message on WhatsApp with the fee payment details. Please pay only after approval.</span></div></li>
       </ol>
-      <a class="reg-cta" href="#" data-action="gform">
+      <a class="reg-cta" href="#" data-action="gform" data-tour="jan">
         <span class="reg-cta-ico" aria-hidden="true"><svg><use href="#t-form"/></svg></span>
-        <span class="reg-cta-txt"><strong>Player Registration Form</strong><small>Opens the Google Form in a new tab</small></span>
+        <span class="reg-cta-txt"><strong>60+ Player Registration Form</strong><small>Opens the Google Form in a new tab</small></span>
         <span class="reg-cta-go" aria-hidden="true">&rsaquo;</span>
       </a>
 </div>
@@ -1727,9 +1873,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   <div class="block">
     <div class="wrap">
       <details class="acc glass big-acc" id="quick-register">
-        <summary><span class="sum-text">Quick Registration<small>Register your team on WhatsApp</small></span></summary>
+        <summary><span class="sum-text">Quick Registration<small>Register your 60+ team on WhatsApp</small></span></summary>
         <div class="acc-body">
-      <p class="qr-intro">Choose an option, fill this in, and WhatsApp opens with your details typed in.</p>
+          <p class="qr-intro">Enter your team details to prepare a WhatsApp message for VCIL.</p>
       <form class="card quick-form" id="reg-form" novalidate>
         <input type="hidden" name="type" value="As a Team">
         <div class="team-only"><svg aria-hidden="true"><use href="#t-players"/></svg><span><strong>As a Team</strong><small>Register your whole team</small></span></div>
@@ -1747,14 +1893,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
             <label for="r-name">Your name (captain or manager)</label>
             <input id="r-name" name="fullname" type="text" autocomplete="name" required>
           </div>
-          <fieldset class="field full">
-            <legend>Category</legend>
-            <div class="choice-row">
-              <label class="choice"><input type="radio" name="category" value="40+"><span>40+</span></label>
-              <label class="choice"><input type="radio" name="category" value="50+"><span>50+</span></label>
-              <label class="choice"><input type="radio" name="category" value="60+"><span>60+</span></label>
-            </div>
-          </fieldset>
+
           <div class="field full">
             <label for="r-place">Place</label>
             <input id="r-place" name="place" type="text" autocomplete="address-level2">
@@ -2031,21 +2170,134 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
      TAB 3: GALLERY (videos + photos)
      ##################################################################### -->
 <section class="page" id="gallery" data-title="Gallery" aria-labelledby="gallery-title">
-  <header class="page-hero" style="--hero-img:url('images/hero-3.jpg')">
+    <header class="page-hero" style="--hero-img:url('images/vcil-2026/dsc08510.webp')">
     <div class="wrap">
       <p class="crumbs"><a href="#home">Home</a><span aria-hidden="true">/</span><span>Gallery</span></p>
       <h1 id="gallery-title">Gallery</h1>
-      <p class="lead">Videos and photos from VCIL cricket.</p>
+        <p class="lead">Season 1 &middot; 50+ T20 &middot; Jaipur, 13&ndash;15 November 2026</p>
       <nav class="subnav" aria-label="On this page">
-        <a href="#videos">Videos</a>
-        <a href="#photos">Photos</a>
+          <a href="#photos">Photos</a>
+          <a href="#replays">Match replays</a>
+          <a href="#media-coverage">Media coverage</a>
+          <a href="#videos">More videos</a>
       </nav>
     </div>
   </header>
 
+    <div class="block" id="photos">
+      <div class="wrap">
+        <div class="block-head"><div><h2>Season 1 photos</h2><span class="seam" aria-hidden="true"></span></div></div>
+        <ul class="season-photos">
+          <li><a class="g-item" href="images/vcil-2026/dsc08599.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc08599-sm.webp" alt="Players and officials from both sides line up across the pitch" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc08510.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc08510-sm.webp" alt="Players in orange and white gather for a team huddle" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04296.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04296-sm.webp" alt="Four players celebrate on the grass beside the trophy" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc07666.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc07666-sm.webp" alt="The team in purple poses on the outfield" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc07670.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc07670-sm.webp" alt="Players in orange and white before the match" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc08531.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc08531-sm.webp" alt="The yellow-shirted team and guests at the pavilion" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc09396.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc09396-sm.webp" alt="The squad in blue lines up with the stumps" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc09401.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc09401-sm.webp" alt="Team portrait in yellow and black" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc09405.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc09405-sm.webp" alt="Players fold their arms for a second team portrait" loading="lazy" width="630" height="420">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04301.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04301-sm.webp" alt="Four teammates pose beside the trophy on the wicket" loading="lazy" width="630" height="420">
+          </a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block" id="replays">
+      <div class="wrap">
+        <div class="block-head"><div><h2>Match replays</h2><span class="seam" aria-hidden="true"></span><p>Watch the 50+ T20 final and four more broadcasts from Jaipur.</p></div></div>
+        <div class="broadcast-grid">
+          <article class="card broadcast">
+            <div class="yt" data-yt="GpcBuAT2BeQ" data-title="Final · Ranveer Singh Stadium">
+              <button class="yt-play" type="button" aria-label="Play Final · Ranveer Singh Stadium, 15 November 2026">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/GpcBuAT2BeQ/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>15 November 2026</small>
+              <h3>Final · Ranveer Singh Stadium</h3>
+              <a href="https://www.youtube.com/live/GpcBuAT2BeQ" target="_blank" rel="noopener" aria-label="Watch Final · Ranveer Singh Stadium, 15 November 2026 on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <div class="yt" data-yt="q4Q_Hpub16k" data-title="Ranveer Singh Stadium">
+              <button class="yt-play" type="button" aria-label="Play Ranveer Singh Stadium, 15 November 2026">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/q4Q_Hpub16k/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>15 November 2026</small>
+              <h3>Ranveer Singh Stadium</h3>
+              <a href="https://www.youtube.com/live/q4Q_Hpub16k" target="_blank" rel="noopener" aria-label="Watch Ranveer Singh Stadium, 15 November 2026 on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <div class="yt" data-yt="J1-TfkP0btw" data-title="Soni Ground">
+              <button class="yt-play" type="button" aria-label="Play Soni Ground, 14 November 2026">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/J1-TfkP0btw/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>14 November 2026</small>
+              <h3>Soni Ground</h3>
+              <a href="https://www.youtube.com/live/J1-TfkP0btw" target="_blank" rel="noopener" aria-label="Watch Soni Ground, 14 November 2026 on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <div class="yt" data-yt="pigICLp5yDY" data-title="Ranveer Singh Stadium">
+              <button class="yt-play" type="button" aria-label="Play Ranveer Singh Stadium, 14 November 2026 &middot; Match 2">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/pigICLp5yDY/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>14 November 2026 &middot; Match 2</small>
+              <h3>Ranveer Singh Stadium</h3>
+              <a href="https://www.youtube.com/live/pigICLp5yDY" target="_blank" rel="noopener" aria-label="Watch Ranveer Singh Stadium, 14 November 2026 &middot; Match 2 on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <div class="yt" data-yt="gs5csyvJ3zA" data-title="Opening day at Ranveer Singh Stadium">
+              <button class="yt-play" type="button" aria-label="Play Opening day at Ranveer Singh Stadium, 13 November 2026">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/gs5csyvJ3zA/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>13 November 2026</small>
+              <h3>Opening day at Ranveer Singh Stadium</h3>
+              <a href="https://www.youtube.com/live/gs5csyvJ3zA" target="_blank" rel="noopener" aria-label="Watch Opening day at Ranveer Singh Stadium, 13 November 2026 on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
   <div class="block" id="videos">
     <div class="wrap">
-      <div class="block-head"><div><h2>Videos</h2><span class="seam" aria-hidden="true"></span><p>Watch VCIL cricket live and on demand on our YouTube channel, visioncricketindia.</p></div></div>
+        <div class="block-head"><div><h2>More VCIL videos</h2><span class="seam" aria-hidden="true"></span></div></div>
       <div class="media-grid">
         <article class="card">
           <div class="yt" data-yt="TvGu8NOTPpw" data-title="Grand Finale: Ransa Super Kings vs ICC 11">
@@ -2068,9 +2320,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     </div>
   </div>
 
-  <div class="block" id="photos">
+    <div class="block" id="archive-photos">
     <div class="wrap">
-      <div class="block-head"><div><h2>Photos</h2><span class="seam" aria-hidden="true"></span><p>Tap a photo to see it full size.</p></div></div>
+        <div class="block-head"><div><h2>From the archives</h2><span class="seam" aria-hidden="true"></span></div></div>
       <ul class="gallery four">
         <li><a class="g-item" href="images/hero-1.jpg" data-lb="gallery"><img src="images/hero-1.jpg" alt="Veteran cricketers in whites, team photo" loading="lazy"></a></li>
         <li><a class="g-item" href="images/hero-2.jpg" data-lb="gallery"><img src="images/hero-2.jpg" alt="Team in blue and yellow kit celebrating on the field" loading="lazy"></a></li>
@@ -2080,6 +2332,160 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     </div>
   </div>
 </section>
+
+  <section class="page" id="media-coverage" data-title="Media Coverage" aria-labelledby="media-title">
+    <header class="page-hero" style="--hero-img:url('images/vcil-2026/dsc04296.webp')">
+      <div class="wrap">
+        <p class="crumbs"><a href="#home">Home</a><span aria-hidden="true">/</span>Media Coverage</p>
+        <h1 id="media-title">Media Coverage</h1>
+        <p class="lead">Five teams came to Jaipur for VCIL’s first 50+ T20 tournament in November 2026. Local reporters followed the league from the unveiling of the team jerseys to Garuda Bengaluru lifting the trophy.</p>
+        <nav class="subnav" aria-label="Media coverage">
+          <a href="#reports">Video reports</a>
+          <a href="#press">Press clippings</a>
+          <a href="#replays">Match replays</a>
+        </nav>
+      </div>
+    </header>
+    <div class="block" id="reports">
+      <div class="wrap">
+        <div class="block-head"><div><h2>Video reports</h2><span class="seam" aria-hidden="true"></span></div></div>
+        <div class="broadcast-grid">
+          <article class="card broadcast">
+            <div class="yt" data-yt="sDw6dzaQ4Co" data-title="VCIL launches in Jaipur for players aged 40+, 50+ and 60+">
+              <button class="yt-play" type="button" aria-label="Play VCIL launches in Jaipur for players aged 40+, 50+ and 60+, Aapni Baataan &middot; YouTube">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/sDw6dzaQ4Co/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>Aapni Baataan &middot; YouTube</small>
+              <h3>VCIL launches in Jaipur for players aged 40+, 50+ and 60+</h3>
+              <a href="https://www.youtube.com/watch?v=sDw6dzaQ4Co" target="_blank" rel="noopener" aria-label="Watch VCIL launches in Jaipur for players aged 40+, 50+ and 60+, Aapni Baataan &middot; YouTube on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <div class="yt" data-yt="i7r--Ge5b-Q" data-title="Veteran cricketers take to the field in Jaipur">
+              <button class="yt-play" type="button" aria-label="Play Veteran cricketers take to the field in Jaipur, Newsflash Express &middot; YouTube">
+                <img loading="lazy" onerror="this.remove()" src="https://i.ytimg.com/vi/i7r--Ge5b-Q/hqdefault.jpg" alt="">
+                <span class="yt-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <small>Newsflash Express &middot; YouTube</small>
+              <h3>Veteran cricketers take to the field in Jaipur</h3>
+              <a href="https://www.youtube.com/watch?v=i7r--Ge5b-Q" target="_blank" rel="noopener" aria-label="Watch Veteran cricketers take to the field in Jaipur, Newsflash Express &middot; YouTube on YouTube">Watch on YouTube &nearr;</a>
+            </div>
+          </article>
+          <article class="card broadcast">
+            <a href="https://x.com/SachBedhadak/status/2121158218705690871/video/1" target="_blank" rel="noopener" class="report-image" aria-label="Watch Sach Bedhadak’s VCIL report on X">
+              <img src="images/vcil-2026/press-4.jpg" alt="Players holding up team jerseys" loading="lazy">
+              <span class="yt-icon" aria-hidden="true"></span>
+            </a>
+            <div class="video-body">
+              <small>Sach Bedhadak &middot; X</small>
+              <h3>Vision Cricket India League in Jaipur</h3>
+              <a href="https://x.com/SachBedhadak/status/2121158218705690871/video/1" target="_blank" rel="noopener">Watch on X &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="block" id="press">
+      <div class="wrap">
+        <div class="block-head"><div><h2>Press clippings &amp; photos</h2><span class="seam" aria-hidden="true"></span><p>Open any image to read the full clipping or view the photo.</p></div></div>
+        <h3 class="press-heading">Season 1 champions</h3>
+        <ul class="press-grid">
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-10.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-10.jpg" loading="lazy" alt="Dainik Bhaskar · 17 November 2026">
+              <span>Dainik Bhaskar · 17 November 2026</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-11.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-11.jpg" loading="lazy" alt="Garuda Bengaluru lift the trophy">
+              <span>Garuda Bengaluru lift the trophy</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-12.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-12.jpg" loading="lazy" alt="Good Morning Sansar · Jaipur">
+              <span>Good Morning Sansar · Jaipur</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-13.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-13.jpg" loading="lazy" alt="Hindustan Express · Season 1 champions">
+              <span>Hindustan Express · Season 1 champions</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-14.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-14.jpg" loading="lazy" alt="The winning squad">
+              <span>The winning squad</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-15.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-15.jpg" loading="lazy" alt="Season 1 title celebrations">
+              <span>Dainik Vishva Janjagruti Samachar · The final</span>
+            </a>
+          </li>
+        </ul>
+        <h3 class="press-heading">The league launch</h3>
+        <ul class="press-grid">
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-1.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-1.jpg" loading="lazy" alt="Dainik Bhaskar · 13 November 2026">
+              <span>Dainik Bhaskar · 13 November 2026</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-3.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-3.jpg" loading="lazy" alt="Hindustan Express · The five teams">
+              <span>Hindustan Express · The five teams</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-6.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-6.jpg" loading="lazy" alt="Jaipur · The jersey unveiling">
+              <span>Jaipur · The jersey unveiling</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-7.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-7.jpg" loading="lazy" alt="Patrika · Veterans take the field">
+              <span>Patrika · Veterans take the field</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-8.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-8.jpg" loading="lazy" alt="Jaipur welcomes the league">
+              <span>Jaipur welcomes the league</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-9.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-9.jpg" loading="lazy" alt="Jaipur · 13 November 2026">
+              <span>Rajdhani · 13 November 2026</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-2.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-2.jpg" loading="lazy" alt="At the press conference">
+              <span>At the press conference</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-item card" href="images/vcil-2026/press-4.jpg" data-lb="press">
+              <img src="images/vcil-2026/press-4.jpg" loading="lazy" alt="The team jerseys">
+              <span>The team jerseys</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
 <!-- #####################################################################
      TAB 4: CONTACT US (contact, socials, questions)
@@ -2143,10 +2549,13 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <details class="acc card"><summary><span class="sum-text">Who can play in VCIL?</span></summary><div class="acc-body"><p>VCIL is for veteran cricketers in three categories: 40+, 50+ and 60+. Whatever your experience or skill level, there is a place for you on our field.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">I haven't played properly in years. Can I still join?</span></summary><div class="acc-body"><p>Yes. VCIL was built for players who put cricket aside for careers, families and responsibilities.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">Is it casual or competitive?</span></summary><div class="acc-body"><p>Both. The cricket is competitive and fair, and it is played in the spirit of friendship, fitness and sportsmanship.</p></div></details>
-        <details class="acc card"><summary><span class="sum-text">Which tournaments are coming up?</span></summary><div class="acc-body"><ul><li>50+ T20 Season 1: 13&ndash;15 November 2026, Soni Cricket Stadium and Ranveer Singh Cricket Ground, Jaipur (registration closed). See the <a href="#schedule">fixtures</a>.</li><li>50+ 40-Overs Pink Ball Tournament: 17&ndash;21 December 2026, Soni Cricket Stadium and Ranveer Singh Cricket Ground, Jaipur</li><li>60+ 40-Overs Pink Ball Tournament: 9&ndash;12 January 2027, Soni Cricket Stadium and Ranveer Singh Cricket Ground, Jaipur</li></ul></div></details>
+        <details class="acc card"><summary><span class="sum-text">Which tournaments are coming up?</span></summary><div class="acc-body"><ul>
+          <li>Season 2, the national 50+ tournament, runs from 17 to 21 December 2026 in Jaipur. Registration is closed. <a href="#sched-dec">See all eight fixtures</a>.</li>
+          <li>Season 3, the 60+ pink ball tournament, runs from 9 to 12 January 2027 in Jaipur. <a href="#ev-jan">View tournament details</a>.</li>
+        </ul></div></details>
         <details class="acc card"><summary><span class="sum-text">How much does it cost to take part?</span></summary><div class="acc-body"><p>Registration is free for the first year. For team entry and player fees, message us on WhatsApp. What each tournament includes is listed under <a href="#fees">What's included</a>.</p></div></details>
-        <details class="acc card"><summary><span class="sum-text">How do I register?</span></summary><div class="acc-body"><p>Open the Player Registration Form in <a href="#how-to-register">Registration &amp; Fees</a>, and upload your ID card inside the form. The VCIL team will send you an approval message with the fee payment details. You can also use the quick WhatsApp registration on the same page.</p></div></details>
-        <details class="acc card"><summary><span class="sum-text">Can my family watch the matches?</span></summary><div class="acc-body"><p>Yes. Matches are streamed live on our YouTube channel, <a href="https://www.youtube.com/@visioncricketindia" target="_blank" rel="noopener">visioncricketindia</a>, with two cameras.</p></div></details>
+        <details class="acc card"><summary><span class="sum-text">How do I register?</span></summary><div id="register-faq" class="acc-body"><p>Only the 60+ tournament is open for registration. Open the Player Registration Form in <a href="#how-to-register">Registration &amp; Fees</a>, and upload your ID card inside the form. The VCIL team will send you an approval message with the fee payment details. You can also use the quick WhatsApp registration on the same page.</p></div></details>
+        <details class="acc card"><summary><span class="sum-text">Can my family watch the matches?</span></summary><div class="acc-body"><p>Yes. Matches are streamed live on our YouTube channel, <a href="https://www.youtube.com/@visioncricketindia" target="_blank" rel="noopener">visioncricketindia</a>, with two cameras. <a href="#replays">Watch Season 1 replays</a>.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">Is there anything beyond the cricket?</span></summary><div class="acc-body"><p>Yes. There is a one-day local Jaipur city tour on 19 December during the 50+ 40-Overs Pink Ball Tournament (entry fees, tolls and food on the tour are self-paid), and a one-day local city tour on 11 January during the 60+ 40-Overs Pink Ball Tournament.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">Where can I read the rules?</span></summary><div class="acc-body"><p>The <a href="#rules">Rules</a> section on the Tournament page has the PDFs. The rules are the same for the 50+ and 60+ formats, apart from the age category.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">Can we order jerseys and apparel for our team?</span></summary><div class="acc-body"><p>Yes. Custom designs are available for all teams. See the design catalogues in the <a href="#shop">VCIL Shop</a> and message us on WhatsApp on +91 86965 55777 with the design number.</p></div></details>
@@ -2193,6 +2602,8 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
           <li><a href="#pride">Our Pride</a></li>
           <li><a href="#sponsorship">Sponsorship</a></li>
           <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#replays">Match replays</a></li>
+          <li><a href="#media-coverage">Media Coverage</a></li>
           <li><a href="#our-team">Our Team</a></li>
           <li><a href="#shop">VCIL Shop</a></li>
           <li><a href="#contact">Contact Us</a></li>
@@ -2308,7 +2719,8 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 <!-- Photo viewer -->
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
   <div class="lb-inner">
-    <img id="lb-img" src="" alt="">
+    <img id="lb-img" alt="">
+    <a class="lb-full" id="lb-full" target="_blank" rel="noopener">Open full size &nearr;</a>
     <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close photo viewer">&times;</button>
     <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo">&#8249;</button>
     <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo">&#8250;</button>
@@ -2375,9 +2787,9 @@ var CONFIG = {
       pleaseNote: []
     },
     {
-      key: "dec", name: "50+ 40-Overs Pink Ball Tournament", short: "50+ 40-Overs (December)", dates: "17–21 December 2026",
+      key: "dec", name: "Season 2 – National 50+ Veterans Tournament", short: "50+ 40-Overs (December)", dates: "17–21 December 2026",
       start: "2026-12-17T00:00:00+05:30", end: "2026-12-21T23:59:59+05:30", link: "#ev-dec", colour: "pink",
-      registrationOpen: true,
+      registrationOpen: false,
       teamFee: "₹25,000", playerFee: "₹18,500",
       includes: [
         "Stay in a 3-star hotel",
@@ -2397,7 +2809,7 @@ var CONFIG = {
       ]
     },
     {
-      key: "jan", name: "60+ 40-Overs Pink Ball Tournament", short: "60+ 40-Overs (January)", dates: "9–12 January 2027",
+      key: "jan", name: "Season 3 – 60+ Pink Ball Tournament", short: "60+ 40-Overs (January)", dates: "9–12 January 2027",
       start: "2027-01-09T00:00:00+05:30", end: "2027-01-12T23:59:59+05:30", link: "#ev-jan", colour: "blue",
       registrationOpen: true,
       teamFee: "₹11,000", playerFee: "₹21,000",
@@ -2710,6 +3122,11 @@ var PLAYERS = [
         else a.removeAttribute("aria-current");
       });
       document.title = page.id === "home" ? HOME_TITLE : page.getAttribute("data-title") + " | " + SITE;
+      // Stop video playback when navigating to another page.
+      $$(".yt iframe").forEach(function (frame) {
+        frame.parentElement.querySelector(".yt-play").hidden = false;
+        frame.remove();
+      });
       setSlides(page.id === "home");
     }
 
@@ -2800,7 +3217,7 @@ var PLAYERS = [
     } else if (action === "gform") {
       var tk = el.getAttribute("data-tour"), tour = tk && CONFIG.tournaments.filter(function (t) { return t.key === tk; })[0];
       var url = CONFIG.playerForm;
-      if (tour) el.hidden = !(tour.registrationOpen && new Date(tour.end).getTime() >= Date.now());
+      if (tour) el.hidden = !registrationAvailable(tour);
       if (url) { el.href = url; el.target = "_blank"; el.rel = "noopener noreferrer"; }
       else {
         el.addEventListener("click", function (e) {
@@ -2834,6 +3251,10 @@ var PLAYERS = [
     if (url) a.href = url; else a.hidden = true;
   });
 
+  function registrationAvailable(tour) {
+    return tour.registrationOpen && Date.now() < new Date(tour.start).getTime();
+  }
+
   /* ---------- Fee cards (built from CONFIG.tournaments) ---------- */
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function tickList(items) { var ul = el("ul", "tick-list"); items.forEach(function (t) { ul.appendChild(el("li", "", t)); }); return ul; }
@@ -2843,12 +3264,12 @@ var PLAYERS = [
   }
   var feeGrid = $("#fee-grid");
   if (feeGrid) {
-    var nowFee = Date.now();
+
     CONFIG.tournaments.slice().sort(function (a, b) {
-      var ao = a.registrationOpen && new Date(a.end).getTime() >= nowFee, bo = b.registrationOpen && new Date(b.end).getTime() >= nowFee;
+      var ao = registrationAvailable(a), bo = registrationAvailable(b);
       return (bo ? 1 : 0) - (ao ? 1 : 0);
     }).forEach(function (t) {
-      var open = t.registrationOpen && new Date(t.end).getTime() >= nowFee;
+      var open = registrationAvailable(t);
       var card = el("article", "fee-card card " + (open ? (t.colour || "blue") : "grey"));
       if (!open) card.appendChild(el("span", "closed-badge", "Registration closed"));
       card.appendChild(el("h3", "", t.name));
@@ -2873,9 +3294,17 @@ var PLAYERS = [
   /* ---------- Registration drop-down: only tournaments still open ---------- */
   var evSelect = $("#r-event");
   if (evSelect) {
-    var openTours = CONFIG.tournaments.filter(function (t) { return t.registrationOpen && new Date(t.start).getTime() > Date.now(); });
+    var openTours = CONFIG.tournaments.filter(registrationAvailable);
     openTours.forEach(function (t) { evSelect.appendChild(el("option", "", t.name)); });
-    evSelect.appendChild(el("option", "", "For future tournaments"));
+    if (!openTours.length) {
+      $("#quick-register").hidden = true;
+      $("#how-to-register .steps").hidden = true;
+      $("#how-to-register .notice").textContent = "Registration is closed for all three seasons.";
+      $("#register .lead").textContent = "New registration dates will be announced here.";
+      $("#register a[href='#quick-register']").hidden = true;
+      $("#home a[href='#register']").textContent = "Registration & fees";
+      $("#register-faq").textContent = "Registration is closed. Please check back for the next tournament.";
+    }
   }
 
   /* ---------- Tournament status, "Next up" strip and countdown ---------- */
@@ -2884,6 +3313,12 @@ var PLAYERS = [
     return { t: t, s: new Date(t.start).getTime(), e: new Date(t.end).getTime() };
   });
   tours.forEach(function (x) {
+    var accepting = registrationAvailable(x.t);
+    $$('[data-registration="' + x.t.key + '"]').forEach(function (badge) {
+      badge.textContent = accepting ? "Registration open" : "Registration closed";
+      badge.classList.toggle("open", accepting);
+      badge.classList.toggle("closed", !accepting);
+    });
     var label = "Upcoming", cls = "";
     if (now >= x.s && now <= x.e) { label = "Live now"; cls = "live"; }
     else if (now > x.e) { label = "Completed"; cls = "done"; }
@@ -2902,7 +3337,7 @@ var PLAYERS = [
     nextUp.setAttribute("href", next.t.link);
   } else {
     nextUp.querySelector("b").textContent = "VCIL";
-    nextText.textContent = "Thank you for a wonderful first season. New dates coming soon.";
+    nextText.textContent = "Thank you for supporting VCIL. New dates coming soon.";
     nextUp.setAttribute("href", "#events");
   }
 
@@ -3080,14 +3515,17 @@ var PLAYERS = [
   reg.addEventListener("submit", function (e) {
     e.preventDefault();
     regMsg.textContent = "";
-    var name = val(reg, "fullname"), phone = val(reg, "phone"), cat = val(reg, "category"), missing = [], first = null;
+    var name = val(reg, "fullname"), phone = val(reg, "phone"), missing = [], first = null;
     if (!name) { missing.push("your name"); first = reg.elements.fullname; }
     if (!phone) { missing.push("your phone number"); first = first || reg.elements.phone; }
-    if (!cat) { missing.push("your category"); first = first || reg.querySelector('input[name="category"]'); }
+    if (!openTours.some(function (tour) { return tour.name === val(reg, "event") && registrationAvailable(tour); })) {
+      regMsg.textContent = "Registration is closed.";
+      return;
+    }
     if (missing.length) { regMsg.textContent = "Please add " + listMissing(missing) + "."; if (first) first.focus(); return; }
     var lines = ["Hello VCIL, I'd like to register a team.", "", "Tournament: " + val(reg, "event")];
     if (val(reg, "team")) lines.push("Team name: " + val(reg, "team"));
-    lines.push("Name: " + name, "Category: " + cat);
+    lines.push("Name: " + name);
     if (val(reg, "place")) lines.push("Place: " + val(reg, "place"));
     lines.push("Phone: " + phone);
     if (val(reg, "email")) lines.push("Email: " + val(reg, "email"));
@@ -3252,7 +3690,8 @@ var PLAYERS = [
       f.title = box.getAttribute("data-title") || "VCIL video";
       f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
       f.allowFullscreen = true;
-      box.replaceChild(f, btn);
+      btn.hidden = true;
+      box.appendChild(f);
     });
   });
 
@@ -3262,6 +3701,7 @@ var PLAYERS = [
     lbIndex = (i + lbList.length) % lbList.length;
     var a = lbList[lbIndex], img = $("img", a);
     lbImg.src = a.getAttribute("href");
+    $("#lb-full").href = lbImg.src;
     lbImg.alt = img ? img.alt : "";
     lbCount.textContent = "Photo " + (lbIndex + 1) + " of " + lbList.length;
     var multi = lbList.length > 1;
