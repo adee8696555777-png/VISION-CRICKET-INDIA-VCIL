@@ -1222,6 +1222,31 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   .yt-play img { background-color: var(--navy); }
   .report-image { flex: 0 0 auto; }
 
+  /* The result remains visible when the tournament details are closed. */
+  .champion { display: flex; align-items: center; gap: 1rem; background: var(--navy-900); color: var(--gold); border-radius: var(--r-s); overflow: hidden; margin-top: .85rem; }
+  .champion-copy { flex: 1; padding: .9rem 0 .9rem 1.2rem; font: 700 1.1rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .06em; }
+  .champion-copy strong { display: block; margin-bottom: .25rem; font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.04; letter-spacing: 0; color: white; text-transform: none; }
+  .champion img { width: min(45%, 360px); aspect-ratio: 3 / 2; height: auto; }
+  #ev-nov > summary { position: relative; padding-right: 1.25rem; }
+  #ev-nov > summary::after { position: absolute; top: 1rem; right: 1rem; }
+  #ev-nov .sum-text > small { padding-right: 2.3rem; }
+  .fx .champion { gap: .4rem; margin-top: .25rem; }
+  .fx .champion-copy { padding: .5rem 0 .5rem .55rem; font-size: .83rem; letter-spacing: .02em; }
+  .fx .champion-copy strong { font-size: 1.12rem; }
+  .fx .champion img { width: 40%; }
+  .fx-grid .fx { height: 100%; }
+  @media (max-width: 640px) {
+    #ev-nov .champion { flex-direction: column; gap: 0; }
+    #ev-nov .champion-copy { width: 100%; padding: .85rem 1rem; }
+    #ev-nov .champion img { width: 100%; }
+    #ev-nov > summary { padding-inline: .8rem; }
+    #ev-nov .sum-text { padding-top: .25rem; }
+  }
+  @media (max-width: 410px), (min-width: 900px) and (max-width: 1099px) {
+    .fx .champion { flex-direction: column; gap: 0; }
+    .fx .champion-copy { width: 100%; padding: .55rem; }
+    .fx .champion img { width: 100%; }
+  }
 </style>
 </head>
 <body class="no-js">
@@ -1370,6 +1395,10 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
             <h3>50+ T20 Season 1</h3>
             <span class="fx-meta">T20 &middot; 5 teams &middot; 2 grounds, Jaipur</span>
             <span class="fx-foot"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span>
+                <span class="champion">
+                  <span class="champion-copy"><strong>Garuda Bengaluru</strong>Season 1 champions</span>
+                  <img src="images/vcil-2026/dsc04570-sm.webp" width="720" height="480" loading="lazy" alt="Garuda Bengaluru with the Season 1 trophy in Jaipur">
+                </span>
           </div>
         </a>
       </li>
@@ -1498,7 +1527,16 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
       <div class="acc-tools"><button class="acc-all" type="button" data-acc-all>Open all</button></div>
       <div class="acc-list">
         <details class="acc card ev" id="ev-nov">
-          <summary><span class="sum-text">50+ T20 Season 1<small>13&ndash;15 November 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span></span></summary>
+            <summary>
+              <span class="sum-text">50+ T20 Season 1
+                <small>13&ndash;15 November 2026 &middot; Jaipur</small>
+                <span class="sum-pills"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span>
+                <span class="champion">
+                  <span class="champion-copy"><strong>Garuda Bengaluru</strong>Season 1 champions</span>
+                  <img src="images/vcil-2026/dsc04570-sm.webp" width="720" height="480" loading="lazy" alt="Garuda Bengaluru with the Season 1 trophy in Jaipur">
+                </span>
+              </span>
+            </summary>
           <div class="acc-body">
             <dl class="facts">
               <dt>Category</dt><dd>50+</dd>
@@ -1508,7 +1546,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
               <dt>Hotel</dt><dd>Kalwad Hill Resorts</dd>
               <dt>Registration</dt><dd><strong>Closed.</strong> All registrations are done.</dd>
             </dl>
-              <p class="event-extra">Garuda Bengaluru won the Season 1 title in Jaipur.</p>
+
             <div class="btn-row">
                 <a class="btn btn-red" href="#replays">Watch replays</a>
               <a class="btn btn-outline" href="#sched-nov">Fixtures</a>
@@ -2188,6 +2226,24 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
       <div class="wrap">
         <div class="block-head"><div><h2>Season 1 photos</h2><span class="seam" aria-hidden="true"></span></div></div>
         <ul class="season-photos">
+          <li><a class="g-item" href="images/vcil-2026/dsc04570.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04570-sm.webp" alt="Garuda Bengaluru with the Season 1 trophy in Jaipur" loading="lazy" width="720" height="480">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04553.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04553-sm.webp" alt="Garuda Bengaluru celebrate as the captain raises the trophy" loading="lazy" width="720" height="480">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04530.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04530-sm.webp" alt="Season 1 champions and guests with their awards" loading="lazy" width="720" height="480">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04495.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04495-sm.webp" alt="The runners-up pose with their trophies" loading="lazy" width="720" height="480">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04436.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04436-sm.webp" alt="Players in purple accept their award at the closing ceremony" loading="lazy" width="720" height="480">
+          </a></li>
+          <li><a class="g-item" href="images/vcil-2026/dsc04499.webp" data-lb="season-one">
+            <img src="images/vcil-2026/dsc04499-sm.webp" alt="Players and guests on stage during the presentation" loading="lazy" width="720" height="480">
+          </a></li>
           <li><a class="g-item" href="images/vcil-2026/dsc08599.webp" data-lb="season-one">
             <img src="images/vcil-2026/dsc08599-sm.webp" alt="Players and officials from both sides line up across the pitch" loading="lazy" width="630" height="420">
           </a></li>
