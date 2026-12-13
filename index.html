@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/hero-1.jpg">
+<link rel="preload" as="image" href="images/vcil-2026/dsc04553.webp">
 
 <script type="application/ld+json">
 {
@@ -302,17 +302,39 @@ button, input, select, textarea { font: inherit; }
   .header-cta .btn-icon { display: none; }
 }
 
-/* Mobile and tablet: the six tabs sit in their own bar that stays at the top */
-.tabbar { position: sticky; top: 0; z-index: 55; background: var(--navy-900); border-bottom: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 8px 20px rgba(0, 0, 0, .25); }
-.tabbar ul { list-style: none; display: flex; justify-content: space-between; width: min(100%, 640px); margin-inline: auto; padding: 0 .25rem; }
-.tabbar li { flex: 1 1 0; }
-.tabbar a { position: relative; display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .55rem .1rem .5rem; text-decoration: none; color: var(--on-dark-muted); font-family: var(--font-display); font-weight: 700; font-size: clamp(.8rem, 3.3vw, 1rem); letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; }
-.tabbar svg { width: 24px; height: 24px; }
-.tabbar a[aria-current="page"] { color: #fff; }
-.tabbar a[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 18%; right: 18%; height: 4px; border-radius: 0 0 4px 4px; background: var(--gold); }
-.tabbar a[aria-current="page"] svg { color: var(--gold); }
-@media (min-width: 1200px) { .tabbar { display: none; } html { scroll-padding-top: calc(var(--header-h) + 16px); } }
-@media (max-width: 1199px) { html { scroll-padding-top: 96px; } }
+/* Sticky quick navigation for smaller screens */
+.tabbar { display: none; }
+@media screen and (max-width: 1350px) {
+  .site-header { position: relative; }
+  .nav-main { display: none; }
+  .tabbar {
+    display: block; position: sticky; top: 0; z-index: 65;
+    background: #071638; border-bottom: 1px solid var(--glass-line); box-shadow: 0 6px 20px #02091c33;
+  }
+  .tabbar ul { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); list-style: none; max-width: 700px; margin: auto; }
+  .tabbar a, #menu-toggle {
+    display: flex; width: 100%; min-height: 60px; align-items: center; justify-content: center;
+    flex-direction: column; gap: .3rem; background: none; border: none; border-top: 3px solid transparent;
+    text-decoration: none; font: 700 clamp(.78rem, 3.6vw, 1rem)/1.05 var(--font-display);
+    color: #e4ebfc; cursor: pointer; text-align: center; padding: .35rem .1rem .5rem;
+  }
+  .tabbar a[aria-current], #menu-toggle[aria-expanded="true"], .tabbar a:hover { color: #ffce61; border-top-color: currentColor; }
+  .tabbar svg { width: 20px; height: 20px; }
+  #more-links { position: absolute; top: 100%; right: 0; left: 0; margin: auto; grid-template-columns: repeat(2,minmax(0,1fr)); background: #0e2450; padding: .6rem; gap: .45rem; box-shadow: 0 14px 32px #0005; border-radius: 0 0 14px 14px; }
+  #more-links a { border: 1px solid #ffffff24; border-radius: 8px; min-height: 48px; font-size: 1.12rem; padding: .5rem; }
+  html { scroll-padding-top: 78px; }
+  .no-js #more-links { display: grid !important; position: static; }
+  .no-js #menu-toggle { display: none; }
+}
+@media screen and (max-width: 600px) {
+  .topstrip .next-up { font-size: .87rem; }
+  .topstrip .next-up b { font-size: .83rem; }
+  .header-inner { min-height: 62px; }
+  .logo-mark { width: 44px; height: 44px; }
+  .brand-name strong { font-size: 1.6rem; }
+  .brand-name span { font-size: .65rem; }
+}
+
 @media (max-width: 380px) { .brand-name strong { font-size: 1.6rem; } .logo-mark { width: 46px; height: 46px; } }
 
 /* ---------- Buttons ---------- */
@@ -414,29 +436,90 @@ a.venue:hover { background: rgba(240, 180, 41, .85); }
 @media (min-width: 760px) { .rail-btns { display: flex; } }
 
 /* ---------- 7. HOME ---------- */
-.hero { position: relative; isolation: isolate; overflow: hidden; min-height: min(92vh, 860px); display: flex; align-items: flex-end; padding: clamp(3rem, 8vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem); }
-.hero-slides { position: absolute; inset: 0; z-index: -2; }
-.hero-slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease; transform: scale(1.04); }
+/* Season photography and league masthead */
+.hero {
+  isolation: isolate;
+  background: radial-gradient(ellipse at 10% 90%, #122e62, transparent 65%), #040d26;
+  overflow: hidden;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  align-items: center;
+  padding-block: clamp(1.7rem, 4vw, 3.4rem);
+}
+.hero-copy { position: relative; z-index: 1; padding-right: 1rem; }
+.hero-kicker, .gallery-caption {
+  display: flex; align-items: center; gap: .65rem;
+  font: 700 1.06rem/1.25 var(--font-display);
+  text-transform: uppercase; letter-spacing: .09em;
+}
+.hero-kicker { color: #e1e9fa; margin-bottom: 1.2rem; }
+.hero-kicker::before, .gallery-caption::before {
+  content: ""; width: 2.3rem; height: 4px; flex: none;
+  background: var(--red); transform: skewX(-28deg);
+}
+#hero-title {
+  text-transform: uppercase; font-weight: 800;
+  font-size: clamp(3rem, 5.7vw, 4.55rem);
+  line-height: .95; letter-spacing: -.015em;
+}
+#hero-title span { display: block; color: #ffca53; }
+.hero-lead { font-size: 1.18rem; line-height: 1.42; margin: 1.05rem 0 1.5rem; max-width: 24rem; color: #e4ebfb; }
+.hero .btn-row { gap: .65rem; }
+.hero .btn { padding-inline: 1.08rem; font-size: 1.12rem; border-radius: 8px; }
+.hero-gallery { min-width: 0; margin: 0; position: relative; }
+.hero-slides {
+  position: relative; aspect-ratio: 3/2; overflow: hidden;
+  background: #02091a; border-radius: 1rem; box-shadow: 0 25px 54px #02071755;
+}
+.hero-slides img { position: absolute; width: 100%; height: 100%; object-fit: cover; inset: 0; opacity: 0; transition: opacity .85s ease; }
 .hero-slides img.is-active { opacity: 1; }
-.hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(4, 13, 38, .98) 0%, rgba(4, 13, 38, .7) 45%, rgba(4, 13, 38, .35) 100%), linear-gradient(90deg, rgba(4, 13, 38, .85), rgba(4, 13, 38, 0) 70%); }
-.hero-inner { display: grid; gap: 2rem; align-items: end; }
-.hero-logo.logo-mark { width: clamp(96px, 22vw, 128px); height: clamp(96px, 22vw, 128px); margin-bottom: 1.1rem; filter: drop-shadow(0 14px 28px rgba(0, 0, 0, .45)); }
-.hero h1 { display: flex; flex-direction: column; gap: .15rem; text-transform: uppercase; font-weight: 800; }
-.hero h1 .kicker { font-size: clamp(1.45rem, 5.2vw, 2.4rem); letter-spacing: .05em; color: var(--gold); margin-bottom: .6rem; line-height: 1.1; }
-.hero h1 .line { font-size: clamp(2.5rem, 9vw, 4.4rem); line-height: .95; }
-.hero-lead { margin: 1.1rem 0 1.5rem; max-width: 36rem; font-size: clamp(1.12rem, 1vw + 1rem, 1.35rem); color: var(--on-dark); }
-.slide-toggle { position: absolute; right: var(--gutter); top: 1rem; padding: .35rem .8rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .45); background: rgba(4, 13, 38, .55); color: #fff; font-size: .9rem; cursor: pointer; }
+.hero-gallery figcaption { display: flex; align-items: center; gap: 1rem; justify-content: space-between; padding-top: .6rem; }
+.gallery-caption { font-size: .97rem; color: #f4f6ff; text-decoration: none; letter-spacing: .05em; }
+.gallery-caption::before { width: 1.5rem; background: var(--gold); }
+.slide-controls { display: flex; gap: .35rem; flex: none; align-items: center; }
+.slide-controls button {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid #ffffff52; background: #091a3d; color: white; cursor: pointer;
+}
+.slide-controls button:hover, .slide-controls button:focus-visible { background: #fff; color: var(--navy); }
+.slide-controls svg { width: 20px; height: 20px; }
+.slide-controls .previous svg { transform: rotate(-90deg); }
+.slide-controls .next svg { transform: rotate(90deg); }
+#slide-toggle::before { content: ""; width: 11px; height: 14px; border-inline: 4px solid currentColor; }
+#slide-toggle[aria-pressed="true"]::before { width: 0; border: 8px solid transparent; border-right: 0; border-left: 12px solid currentColor; margin-left: 3px; }
+.match-clock { background: #102758; border-block: 1px solid #ffffff24; }
+.scoreboard { display: flex; justify-content: space-between; align-items: center; padding-block: 1.2rem; gap: 1rem; }
+.scoreboard-title { font: 700 clamp(1.45rem, 2.1vw, 2rem)/1.13 var(--font-display); color: #fff; margin: 0; }
+.scoreboard-foot { margin: .3rem 0 0; color: #d4e0fa; font-size: 1.04rem; }
+.scoreboard-live { margin: 0; font: 800 2rem var(--font-display); color: var(--gold); text-transform: uppercase; }
+.scoreboard-grid { flex: none; display: grid; grid-template-columns: repeat(4, 1fr); width: min(40%, 26rem); }
+.tile { display: grid; text-align: center; gap: .25rem; }
+.tile + .tile { border-left: 1px solid #ffffff35; }
+.tile-num { font: 800 clamp(2.1rem, 4vw, 3.2rem)/1 var(--font-display); font-variant-numeric: tabular-nums; color: #ffce61; }
+.tile-label { font-size: .84rem; color: #e6eeff; }
+@media (max-width: 959px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 1.3rem; max-width: 680px; }
+  .hero-copy { padding-right: 0; }
+  #hero-title { font-size: clamp(2.5rem, 10.3vw, 4.7rem); }
+  .hero-lead { font-size: 1.06rem; margin: .8rem 0 1.15rem; max-width: none; }
+  .hero-kicker { margin-bottom: .75rem; font-size: .95rem; }
+  .hero .btn-row { display: grid; grid-template-columns: 1fr 1fr; max-width: 29rem; }
+  .hero .btn { padding-inline: .4rem; font-size: 1.03rem; }
+  .hero-gallery figcaption { gap: .5rem; }
+  .gallery-caption { font-size: .9rem; letter-spacing: .015em; }
+  .gallery-caption::before { display: none; }
+  .scoreboard { flex-wrap: wrap; }
+  .scoreboard-grid { flex: 1; min-width: min(100%, 19rem); }
+  .scoreboard-foot { font-size: .95rem; }
+}
+@media (max-width: 420px) {
+  .hero-inner { padding-block: 1.4rem .9rem; }
+  .hero .btn { font-size: .97rem; }
+  .hero-kicker { font-size: .85rem; letter-spacing: .055em; }
+}
 
-/* Countdown scoreboard */
-.scoreboard { background: rgba(4, 13, 38, .82); border: 1px solid var(--glass-line); border-top: 5px solid var(--red); border-radius: var(--r-m); padding: 1.2rem 1.2rem 1rem; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); max-width: 30rem; }
-.scoreboard-title { margin: 0 0 .8rem; font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; text-transform: uppercase; color: #fff; line-height: 1.1; }
-.scoreboard-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
-.tile { display: flex; flex-direction: column; align-items: center; padding: .6rem .2rem .45rem; border-radius: var(--r-s); background: #0B1A44; border: 1px solid rgba(255, 255, 255, .08); }
-.tile-num { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 8vw, 3rem); line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
-.tile-label { font-size: .85rem; color: var(--on-dark-muted); margin-top: .25rem; }
-.scoreboard-foot { margin: .9rem 0 0; font-size: .98rem; color: var(--on-dark-muted); }
-.scoreboard-live { margin: 0; font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--gold); text-transform: uppercase; }
-@media (min-width: 960px) { .hero-inner { grid-template-columns: 1.4fr 1fr; } .scoreboard { justify-self: end; width: 100%; } }
 
 /* Match centre: one card per tournament, like a fixtures strip */
 .match-centre { position: relative; z-index: 2; margin-top: -1.2rem; }
@@ -846,22 +929,6 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 .nav-main a::after { left: .75rem; right: .75rem; }
 @media (max-width: 380px) { .brand-name span { font-size: .62rem; } }
 
-/* Phone tab bar: six tabs, labels may use two lines */
-.tabbar a { text-transform: none; font-size: clamp(.72rem, 3.1vw, .98rem); letter-spacing: 0; white-space: normal; text-align: center; line-height: 1.05; padding: .5rem .1rem .45rem; gap: .2rem; }
-.tabbar a span { display: block; max-width: 6.2em; }
-.tabbar svg { width: 23px; height: 23px; }
-
-/* Hero: bigger logo with the league name beside it; tagline next to the countdown */
-.hero { min-height: min(80vh, 760px); padding-top: clamp(2rem, 5vw, 3.5rem); }
-.hero-brand { display: flex; align-items: center; gap: clamp(.9rem, 3vw, 1.5rem); margin-bottom: 1.1rem; }
-.hero-brand .hero-logo.logo-mark { width: clamp(110px, 28vw, 172px); height: clamp(110px, 28vw, 172px); margin: 0; }
-.hero h1#hero-title { display: block; font-size: clamp(2rem, 7vw, 3.9rem); font-weight: 800; text-transform: uppercase; line-height: .98; letter-spacing: .01em; }
-.hero h1#hero-title span { display: block; color: var(--gold); }
-.hero-lead { margin-top: 0; }
-.hero-side { display: flex; flex-direction: column; gap: .8rem; }
-.tagline { margin: 0; font-family: var(--font-display); font-weight: 800; text-transform: uppercase; color: #fff; font-size: clamp(1.6rem, 5.8vw, 2.85rem); line-height: 1; text-shadow: 0 4px 18px rgba(0, 0, 0, .5); }
-@media (min-width: 960px) { .hero-side { justify-self: end; width: 100%; max-width: 30rem; } .hero-side .scoreboard { max-width: none; } }
-@media (max-width: 480px) { .hero-brand { gap: .8rem; } }
 
 /* Founder */
 .proverb { margin: 0 0 1.5rem; padding: .4rem 0 .4rem 1.2rem; border-left: 6px solid var(--red); }
@@ -958,7 +1025,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 .page > .block:first-of-type, .page-hero + .block { padding-top: clamp(2rem, 5vw, 3rem); }
 
 .toast { width: max-content; }
-@media (max-width: 959px) { .slide-toggle { top: auto; bottom: .7rem; } .founder-photo { min-height: 0; } .founder-photo img { aspect-ratio: 4 / 3.6; max-height: 420px; } }
+@media (max-width: 959px) { .founder-photo { min-height: 0; } .founder-photo img { aspect-ratio: 4 / 3.6; max-height: 420px; } }
 
 /* =====================================================================
    DRAFT 7 (master prompt)
@@ -1077,10 +1144,6 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 /* Seven tabs */
 .nav-main a { padding: 0 clamp(.38rem, .55vw, .7rem); font-size: clamp(.98rem, 1.12vw, 1.15rem); }
 .nav-main a::after { left: .4rem; right: .4rem; }
-.tabbar.seven ul { width: 100%; max-width: 720px; padding: 0 .1rem; }
-.tabbar.seven a { font-size: clamp(.64rem, 2.75vw, .92rem); padding-left: 0; padding-right: 0; }
-.tabbar.seven a span { max-width: 5.6em; }
-.tabbar.seven svg { width: 21px; height: 21px; }
 
 /* Player Registration Form button */
 .reg-cta { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.4rem; padding: clamp(1.1rem, 4vw, 1.6rem) clamp(1.1rem, 4vw, 1.8rem); border-radius: var(--r-l); background: linear-gradient(135deg, #E23A50, var(--red) 45%, var(--red-dark)); color: #fff; text-decoration: none; box-shadow: 0 16px 34px rgba(215, 38, 61, .35); min-height: 96px; }
@@ -1140,12 +1203,6 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 .field input[type="file"] { padding: .55rem; min-height: 0; }
 .hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 #rv-submit:disabled { opacity: .7; cursor: wait; }
-.tabbar.seven ul { overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
-.tabbar.seven ul::-webkit-scrollbar { display: none; }
-.tabbar.seven li { flex: 1 0 auto; }
-.tabbar.seven a { padding: .5rem .18rem .45rem; }
-
-.seam { width: 165px; height: 35px; background-size: 165px 35px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='28' viewBox='0 0 132 28'%3E%3Cg transform='rotate(35 24 14)'%3E%3Crect x='20' y='5' width='9' height='18' rx='2.5' fill='%23F0B429'/%3E%3Crect x='23' y='0' width='3' height='7' rx='1.2' fill='%23fff'/%3E%3C/g%3E%3Ccircle cx='66' cy='14' r='10' fill='%23D7263D'/%3E%3Cpath d='M59 6c3.5 5 3.5 11 0 16M73 6c-3.5 5-3.5 11 0 16' stroke='%23fff' stroke-width='1.4' fill='none' stroke-linecap='round'/%3E%3Cg stroke='%23fff' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M100 7v19M108 7v19M116 7v19'/%3E%3C/g%3E%3Cpath d='M98.5 5h19' stroke='%23F0B429' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left center / 165px 35px; }
 
 /* Team player gallery: existing VCIL navy, red and gold palette. */
 .squad-grid {list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
@@ -1156,17 +1213,11 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 .squad-top {font-size:1rem;color:var(--gold);padding:.5rem;}
 @media(min-width:600px){.squad-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;}}
 @media(min-width:1000px){.squad-grid{grid-template-columns:repeat(5,minmax(0,1fr));}}
-.tabbar {overflow-x:auto;scrollbar-width:thin;}
-.tabbar ul {width:max-content;min-width:100%;gap:.3rem;}
-.tabbar li {flex:0 0 auto;}
-.tabbar a {padding-inline:.65rem;min-height:62px;}
 @media(min-width:1200px){.nav-main a{padding-inline:.55rem;font-size:1.12rem;}.nav-main a::after{left:.55rem;right:.55rem;}}
-@media(min-width:1200px) and (max-width:1350px){.nav-main{display:none;}.tabbar{display:block;}.site-header{position:relative;}html{scroll-padding-top:96px;}}
 .founder-photo img {object-position:center 25%;}
 
   /* Tournament navigation and match days */
   .nav-main a { font-size: 1rem; padding-inline: .4rem; letter-spacing: .01em; }
-  .tabbar.seven a { padding-inline: .4rem; }
   .season-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; margin-top: 1rem; }
   .season-links a { padding-block: .55rem; color: var(--gold); font-weight: 700; text-underline-offset: .25em; }
   .season-links a:hover { color: white; }
@@ -1230,23 +1281,88 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   #ev-nov > summary { position: relative; padding-right: 1.25rem; }
   #ev-nov > summary::after { position: absolute; top: 1rem; right: 1rem; }
   #ev-nov .sum-text > small { padding-right: 2.3rem; }
-  .fx .champion { gap: .4rem; margin-top: .25rem; }
-  .fx .champion-copy { padding: .5rem 0 .5rem .55rem; font-size: .83rem; letter-spacing: .02em; }
-  .fx .champion-copy strong { font-size: 1.12rem; }
-  .fx .champion img { width: 40%; }
-  .fx-grid .fx { height: 100%; }
-  @media (max-width: 640px) {
-    #ev-nov .champion { flex-direction: column; gap: 0; }
-    #ev-nov .champion-copy { width: 100%; padding: .85rem 1rem; }
-    #ev-nov .champion img { width: 100%; }
-    #ev-nov > summary { padding-inline: .8rem; }
-    #ev-nov .sum-text { padding-top: .25rem; }
+/* Calendar and gallery */
+.match-centre { padding-top: clamp(2rem, 4vw, 3.5rem); margin-top: 0; }
+.match-centre .block-head { align-items: center; margin-bottom: 1.15rem; }
+.match-centre .block-head > a { color: #ffce61; font-weight: 700; }
+.fx-grid { gap: 1rem; }
+.fx-grid .fx { height: 100%; min-height: 144px; }
+.fx-grid .fx-date { width: 96px; background: #193977; }
+.fx-grid li:nth-child(2) .fx-date { background: #ae1746; }
+.fx-grid li:nth-child(3) .fx-date { background: #174295; }
+.fx-grid .fx-foot { margin-top: .35rem; }
+.fx-grid .fx-body { justify-content: center; }
+.fx-grid .fx-body h3 { font-size: 1.6rem; }
+.fx-grid .fx .champion { gap: .75rem; flex-direction: row; }
+.fx-grid .fx .champion img { width: 48%; }
+.fx-grid .fx .champion-copy { width: auto; padding: .6rem 0 .6rem .8rem; font-size: 1rem; }
+.fx-grid .fx .champion-copy strong { font-size: 1.55rem; }
+@media (min-width: 900px) {
+  .fx-grid { grid-template-columns: 1fr 1fr; }
+  .fx-grid li:first-child { grid-row: span 2; }
+}
+@media (max-width: 540px) {
+  .fx-grid .fx-date { width: 72px; padding-inline: .35rem; }
+  .fx-grid .fx-date .d { font-size: 1.35rem; }
+  .fx-grid .fx-body { padding: .9rem; }
+  .fx-grid .fx-body h3 { font-size: 1.35rem; }
+  .fx-grid .fx .champion { flex-direction: column; gap: 0; }
+  .fx-grid .fx .champion-copy { width: 100%; padding: .7rem; font-size: .9rem; }
+  .fx-grid .fx .champion-copy strong { font-size: 1.3rem; }
+  .fx-grid .fx .champion img { width: 100%; }
+}
+.stats .stat { background: none; backdrop-filter: none; border: none; border-radius: 0; border-top: 1px solid #fff4; padding: 1rem .1rem; }
+.stats .stat-num { color: #ffcf63; }
+.seam { height: 4px; width: 76px; margin-top: .75rem; transform: skewX(-24deg); background: linear-gradient(90deg, #ed3853 0 62%, transparent 62% 68%, #ffca53 68% 89%, transparent 89% 95%, #fff 95%); }
+.page-hero { padding-block: clamp(2rem, 5vw, 4rem) 2rem; }
+.page-hero::before { opacity: .78; background-position: center 45%; }
+.page-hero h1 { font-size: clamp(2.7rem, 8vw, 5.2rem); }
+.page-hero .subnav { display: flex; flex-wrap: wrap; gap: .55rem; mask-image: none; margin-top: 1.35rem; }
+.page-hero .subnav a { border-radius: 7px; }
+.season-photos .g-item { background: #0a1631; box-shadow: 0 6px 18px #01092230; }
+.season-photos .g-item:focus-visible { outline-offset: 4px; }
+#lb-caption { position: absolute; top: .9rem; left: 18%; right: 18%; color: white; line-height: 1.25; text-align: center; margin: 0; pointer-events: none; }
+@media (max-width: 740px) {
+  .page-hero .subnav a { padding: .4rem .75rem; font-size: 1rem; }
+  .page-hero h1 { overflow-wrap: anywhere; }
+  .fab { width: 44px; height: 44px; right: .55rem; }
+  .fab svg { height: 22px; width: 22px; }
+  #lb-caption { top: auto; bottom: 4.8rem; left: 1rem; right: 1rem; font-size: .97rem; }
+  .lb-inner { padding-bottom: 10rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .is-current .hero-copy, .is-current .page-hero h1 { animation: settle .5s ease-out both; }
+  .is-current .hero-gallery { animation: settle .55s .09s ease-out both; }
+  .acc[open] > .acc-body, #more-links:not([hidden]) { animation: settle .25s ease-out; }
+  .fx, .broadcast, .press-item, .btn, .season-photos .g-item { transition: transform .23s ease, box-shadow .23s ease, background-color .2s ease, color .2s ease; }
+  .lightbox[open] #lb-img { animation: settle .2s ease-out; }
+  @keyframes settle { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  @media (hover: hover) {
+    .fx:hover, .press-item:hover, .btn:hover, .season-photos .g-item:hover { transform: translateY(-3px); box-shadow: 0 10px 26px #020a2455; }
   }
-  @media (max-width: 410px), (min-width: 900px) and (max-width: 1099px) {
-    .fx .champion { flex-direction: column; gap: 0; }
-    .fx .champion-copy { width: 100%; padding: .55rem; }
-    .fx .champion img { width: 100%; }
-  }
+}
+@media (max-width: 640px) {
+  #ev-nov .champion { flex-direction: column; gap: 0; }
+  #ev-nov .champion-copy { width: 100%; padding: .85rem 1rem; }
+  #ev-nov .champion img { width: 100%; }
+  #ev-nov > summary { padding-inline: .8rem; }
+  #ev-nov .sum-text { padding-top: .25rem; }
+}
+
+@media (max-width: 1350px) {
+  .site-header .fab-wa { position: static; margin-left: auto; width: 44px; height: 44px; flex: none; }
+  .site-header .fab-wa svg { width: 23px; height: 23px; }
+  .fab-top { bottom: calc(.75rem + env(safe-area-inset-bottom, 0px)); }
+  .topstrip-links [data-action="whatsapp"] { display: none; }
+}
+@media (min-width: 960px) and (max-width: 1120px) {
+  .hero .btn { padding-inline: .7rem; font-size: 1.02rem; }
+}
+@media (max-width: 560px) {
+  .topstrip .next-up span { white-space: normal; font-size: .85rem; line-height: 1.25; padding-block: .3rem; }
+  .match-centre .block-head h2 { font-size: 1.8rem; }
+  .match-centre .block-head > a { font-size: .95rem; }
+}
 </style>
 </head>
 <body class="no-js">
@@ -1305,6 +1421,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
       <span class="logo-mark" role="img" aria-label="VCIL logo"></span>
       <span class="brand-name"><strong>VCIL</strong><span>Vision Cricket India League</span></span>
     </a>
+    <a class="fab fab-wa" id="fab-wa" href="#" data-action="whatsapp" data-msg="Hello VCIL, I'd like to know more about the league." aria-label="Chat with VCIL on WhatsApp" hidden><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
     <nav class="nav-main" aria-label="Main">
       <ul>
         <li><a href="#tournament" data-tab="tournament">Tournament</a></li>
@@ -1321,18 +1438,26 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   </div>
 </header>
 
-<!-- Phones and tablets: the same six tabs in a bar that stays at the top -->
-<nav class="tabbar seven" aria-label="Main">
+<!-- Small-screen shortcuts and full site menu -->
+<nav class="tabbar" aria-label="Main">
   <ul>
-    <li><a href="#tournament" data-tab="tournament"><svg aria-hidden="true"><use href="#t-cup"/></svg><span>Tournament</span></a></li>
-    <li><a href="#sponsorship" data-tab="sponsorship"><svg aria-hidden="true"><use href="#t-hand"/></svg><span>Sponsorship</span></a></li>
-    <li><a href="#gallery" data-tab="gallery"><svg aria-hidden="true"><use href="#t-cam"/></svg><span>Gallery</span></a></li>
-      <li><a href="#media-coverage" data-tab="media-coverage" aria-label="Media Coverage"><svg aria-hidden="true"><use href="#i-yt"/></svg><span>Media</span></a></li>
-    <li><a href="#contact" data-tab="contact"><svg aria-hidden="true"><use href="#t-contact"/></svg><span>Contact Us</span></a></li>
-    <li><a href="#register" data-tab="register"><svg aria-hidden="true"><use href="#t-form"/></svg><span>Registration &amp; Fees</span></a></li>
-    <li><a href="#shop" data-tab="shop"><svg aria-hidden="true"><use href="#i-shirt"/></svg><span>VCIL Shop</span></a></li>
-    <li><a href="#players" data-tab="players"><svg aria-hidden="true"><use href="#t-star"/></svg><span>Players</span></a></li>
-    <li><a href="#pride" data-tab="pride"><svg aria-hidden="true"><use href="#t-star"/></svg><span>Our Pride</span></a></li>
+    <li><a href="#tournament" data-tab="tournament"><svg aria-hidden="true"><use href="#t-cup"/></svg>Tournament</a></li>
+    <li><a href="#gallery" data-tab="gallery"><svg aria-hidden="true"><use href="#t-cam"/></svg>Gallery</a></li>
+    <li><a href="#media-coverage" data-tab="media-coverage" aria-label="Media Coverage"><svg aria-hidden="true"><use href="#i-yt"/></svg>Media</a></li>
+    <li><a href="#register" data-tab="register" aria-label="Registration and fees"><svg aria-hidden="true"><use href="#t-form"/></svg>Register</a></li>
+    <li><button id="menu-toggle" type="button" aria-expanded="false" aria-controls="more-links">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>More
+    </button></li>
+  </ul>
+  <ul id="more-links" hidden>
+    <li><a href="#home" data-tab="home">Home</a></li>
+    <li><a href="#schedule">Fixtures</a></li>
+    <li><a href="#players" data-tab="players">Players</a></li>
+    <li><a href="#pride" data-tab="pride">Our Pride</a></li>
+    <li><a href="#replays">Match replays</a></li>
+    <li><a href="#shop" data-tab="shop">VCIL Shop</a></li>
+    <li><a href="#sponsorship" data-tab="sponsorship">Sponsorship</a></li>
+    <li><a href="#contact" data-tab="contact">Contact us</a></li>
   </ul>
 </nav>
 
@@ -1343,50 +1468,54 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
      ##################################################################### -->
 <section class="page" id="home" data-title="Home" aria-labelledby="hero-title">
 
-  <div class="hero">
-    <div class="hero-slides" aria-hidden="true">
-      <img class="is-active" src="images/hero-1.jpg" alt="" fetchpriority="high">
-      <img data-src="images/hero-2.jpg" alt="">
-      <img data-src="images/hero-3.jpg" alt="">
-      <img data-src="images/hero-4.jpg" alt="">
-    </div>
-    <div class="hero-shade" aria-hidden="true"></div>
-
-    <div class="wrap hero-inner">
-      <div>
-        <div class="hero-brand">
-          <span class="logo-mark hero-logo" role="img" aria-label="Vision Cricket India League (VCIL) logo"></span>
-          <h1 id="hero-title">Vision Cricket India League <span>(VCIL)</span></h1>
+    <div class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">Veterans cricket &middot; Jaipur, India</p>
+          <h1 id="hero-title">Vision Cricket <span>India League</span></h1>
+          <p class="hero-lead">No Politics. No Egos. Only Fair Cricket.<br>For players aged 40+, 50+ and 60+.</p>
+          <div class="btn-row">
+            <a class="btn btn-red" href="#register">60+ registration</a>
+            <a class="btn btn-ghost" href="#sched-dec">December fixtures</a>
+          </div>
         </div>
-        <p class="hero-lead">A cricket family for veterans in the 40+, 50+ and 60+ categories, based in Jaipur.</p>
-        <div class="btn-row">
-          <a class="btn btn-red" href="#register">60+ registration</a>
-          <a class="btn btn-ghost" href="#sched-dec">December fixtures</a>
-        </div>
+        <figure class="hero-gallery" aria-label="Season 1 highlights">
+          <div class="hero-slides">
+            <img class="is-active" src="images/vcil-2026/dsc04553.webp" alt="Garuda Bengaluru lift the Season 1 trophy" fetchpriority="high">
+            <img data-src="images/vcil-2026/dsc08510.webp" alt="Players gather for a team huddle" aria-hidden="true">
+            <img data-src="images/vcil-2026/dsc08599.webp" alt="Both sides line up before a match" aria-hidden="true">
+            <img data-src="images/vcil-2026/dsc04570.webp" alt="Garuda Bengaluru pose with the trophy" aria-hidden="true">
+          </div>
+          <figcaption>
+            <a class="gallery-caption" href="#photos">Season 1 gallery &nearr;</a>
+            <div class="slide-controls" hidden>
+              <button type="button" class="previous" aria-label="Previous highlight"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button type="button" id="slide-toggle" aria-label="Pause slideshow" aria-pressed="false"></button>
+              <button type="button" class="next" aria-label="Next highlight"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+            </div>
+          </figcaption>
+        </figure>
       </div>
-
-      <div class="hero-side">
-        <p class="tagline">No Politics. No Egos. Only Fair Cricket.</p>
-        <div class="scoreboard" aria-labelledby="cd-title">
+    </div>
+    <div class="match-clock">
+      <div class="scoreboard wrap" aria-labelledby="cd-title">
+        <div>
           <p class="scoreboard-title" id="cd-title">Season 2 starts in</p>
           <p class="visually-hidden" id="cd-sr">Season 2 starts on 17 December 2026 in Jaipur.</p>
-          <div class="scoreboard-grid" id="countdown" aria-hidden="true">
-            <div class="tile"><span class="tile-num" data-cd="days">--</span><span class="tile-label">Days</span></div>
-            <div class="tile"><span class="tile-num" data-cd="hours">--</span><span class="tile-label">Hours</span></div>
-            <div class="tile"><span class="tile-num" data-cd="mins">--</span><span class="tile-label">Minutes</span></div>
-            <div class="tile"><span class="tile-num" data-cd="secs">--</span><span class="tile-label">Seconds</span></div>
-          </div>
-          <p class="scoreboard-live" id="countdown-live" hidden>Live now</p>
-          <p class="scoreboard-foot" id="cd-foot">First ball: Thursday 17 December 2026, Jaipur.</p>
+          <p class="scoreboard-foot" id="cd-foot">Thursday 17 December 2026, Jaipur</p>
         </div>
+        <div class="scoreboard-grid" id="countdown" aria-hidden="true">
+          <div class="tile"><span class="tile-num" data-cd="days">--</span><span class="tile-label">Days</span></div>
+          <div class="tile"><span class="tile-num" data-cd="hours">--</span><span class="tile-label">Hours</span></div>
+          <div class="tile"><span class="tile-num" data-cd="mins">--</span><span class="tile-label">Minutes</span></div>
+          <div class="tile"><span class="tile-num" data-cd="secs">--</span><span class="tile-label">Seconds</span></div>
+        </div>
+        <p class="scoreboard-live" id="countdown-live" hidden>Live now</p>
       </div>
     </div>
-    <button class="slide-toggle" type="button" id="slide-toggle" aria-pressed="false" hidden>Pause photos</button>
-  </div>
-
   <!-- The three tournaments at a glance -->
   <div class="wrap match-centre">
-    <h2 class="visually-hidden">Tournaments at a glance</h2>
+    <div class="block-head"><h2>Tournaments</h2><a href="#schedule">View fixtures &rarr;</a></div>
     <ul class="fx-grid">
       <li>
         <a class="fx" href="#ev-nov">
@@ -2774,11 +2903,11 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close photo viewer">&times;</button>
     <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo">&#8249;</button>
     <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo">&#8250;</button>
+    <p id="lb-caption"></p>
     <p class="lb-count" id="lb-count" aria-live="polite"></p>
   </div>
 </dialog>
 
-<a class="fab fab-wa" id="fab-wa" href="#" data-action="whatsapp" data-msg="Hello VCIL, I'd like to know more about the league." aria-label="Chat with VCIL on WhatsApp" hidden><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 <button class="fab fab-top" id="to-top" type="button" aria-label="Back to top"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
@@ -3152,12 +3281,32 @@ var PLAYERS = [
   var pages = $$("main > .page"), current = null, firstRoute = true;
   var tabLinks = $$("[data-tab]");
 
+  var menuToggle = $("#menu-toggle"), moreLinks = $("#more-links");
+  function toggleMenu(open) {
+    moreLinks.hidden = !open;
+    menuToggle.setAttribute("aria-expanded", String(open));
+  }
+  menuToggle.addEventListener("click", function () { toggleMenu(moreLinks.hidden); });
+  document.addEventListener("click", function (event) {
+    if (!menuToggle.contains(event.target) && !moreLinks.hidden) toggleMenu(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !moreLinks.hidden) {
+      toggleMenu(false);
+      menuToggle.focus();
+    }
+  });
+  document.addEventListener("focusin", function (event) {
+    if (!moreLinks.hidden && !event.target.closest(".tabbar")) toggleMenu(false);
+  });
+
   function openParents(el) {
     var d = el.tagName === "DETAILS" ? el : el.closest("details");
     while (d) { d.open = true; d = d.parentElement ? d.parentElement.closest("details") : null; }
   }
 
   function route(hash) {
+    toggleMenu(false);
     var id = decodeURIComponent(String(hash || "").replace(/^#\/?/, ""));
     var target = id ? document.getElementById(id) : null;
     var page = target ? (target.classList.contains("page") ? target : target.closest(".page")) : null;
@@ -3383,7 +3532,7 @@ var PLAYERS = [
   if (next) {
     var liveNow = now >= next.s;
     nextUp.querySelector("b").textContent = liveNow ? "Live now" : "Next up";
-    nextText.textContent = next.t.name + " \u00B7 " + next.t.dates + " \u00B7 Jaipur";
+    nextText.textContent = (window.innerWidth < 600 ? next.t.short.split(" (")[0] : next.t.name) + " \u00B7 " + next.t.dates + " \u00B7 Jaipur";
     nextUp.setAttribute("href", next.t.link);
   } else {
     nextUp.querySelector("b").textContent = "VCIL";
@@ -3413,7 +3562,7 @@ var PLAYERS = [
     }
     cdTitle.textContent = next.t.name + " starts in";
     cdSr.textContent = next.t.name + " starts on " + firstBall(next.s) + " in Jaipur.";
-    cdFoot.textContent = "First ball: " + firstBall(next.s) + ", Jaipur.";
+    cdFoot.textContent = firstBall(next.s) + ", Jaipur.";
     tick();
     cdTimer = setInterval(tick, 1000);
   }
@@ -3428,39 +3577,52 @@ var PLAYERS = [
   }
   setupCountdown();
 
-  /* ---------- Hero photo slideshow (runs only on the Home page) ---------- */
-  var slides = $$(".hero-slides img"), slideIndex = 0, slideTimer = null, slideToggle = $("#slide-toggle"), slidesPaused = false, slidesLoaded = false;
-  function loadRestOfSlides() {
-    if (slidesLoaded) return;
-    slidesLoaded = true;
-    slides.forEach(function (img) {
-      if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
-      img.addEventListener("error", function () { img.remove(); slides = $$(".hero-slides img"); });
-    });
-  }
-  function nextSlide() {
+  /* Hero photographs. Manual controls also work with reduced motion. */
+  var slides = $$(".hero-slides img"), slideIndex = 0, slideTimer;
+  var slideToggle = $("#slide-toggle"), slidesPaused = reduceMotion;
+  var heroVisible = true;
+
+  function showSlide(step) {
     if (slides.length < 2) return;
-    slides[slideIndex].classList.remove("is-active");
-    slideIndex = (slideIndex + 1) % slides.length;
-    slides[slideIndex].classList.add("is-active");
+    var old = slides[slideIndex];
+    slideIndex = (slideIndex + step + slides.length) % slides.length;
+    var nextImage = slides[slideIndex];
+    old.classList.remove("is-active");
+    old.setAttribute("aria-hidden", "true");
+    nextImage.classList.add("is-active");
+    nextImage.removeAttribute("aria-hidden");
   }
-  function stopSlides() { if (slideTimer) clearInterval(slideTimer); slideTimer = null; }
+
   function setSlides(on) {
-    if (reduceMotion || slides.length < 2) return;
-    stopSlides();
-    if (on && !slidesPaused && document.readyState === "complete") { loadRestOfSlides(); slideTimer = setInterval(nextSlide, 6000); }
+    clearInterval(slideTimer);
+    if (!on || document.hidden || !heroVisible || slides.length < 2) return;
+    slides.forEach(function (img) {
+      if (!img.dataset.src) return;
+      img.src = img.dataset.src;
+      img.removeAttribute("data-src");
+    });
+    if (!slidesPaused) slideTimer = setInterval(function () { showSlide(1); }, 7500);
   }
-  if (!reduceMotion && slides.length > 1) {
-    window.addEventListener("load", function () {
-      slideToggle.hidden = false;
-      setSlides(current && current.id === "home");
+
+  function pausePhotos(paused) {
+    slidesPaused = paused;
+    slideToggle.setAttribute("aria-pressed", String(paused));
+    slideToggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+    setSlides(current === $("#home"));
+  }
+
+  $(".slide-controls").hidden = false;
+  pausePhotos(reduceMotion);
+  slideToggle.addEventListener("click", function () { pausePhotos(!slidesPaused); });
+  $(".slide-controls .previous").addEventListener("click", function () { pausePhotos(true); showSlide(-1); });
+  $(".slide-controls .next").addEventListener("click", function () { pausePhotos(true); showSlide(1); });
+  document.addEventListener("visibilitychange", function () { setSlides(current === $("#home")); });
+  if ("IntersectionObserver" in window) {
+    var heroObserver = new IntersectionObserver(function (entries) {
+      heroVisible = entries[0].isIntersecting;
+      setSlides(current === $("#home"));
     });
-    slideToggle.addEventListener("click", function () {
-      slidesPaused = !slidesPaused;
-      slideToggle.textContent = slidesPaused ? "Play photos" : "Pause photos";
-      slideToggle.setAttribute("aria-pressed", String(slidesPaused));
-      setSlides(!slidesPaused);
-    });
+    heroObserver.observe($(".hero-gallery"));
   }
 
   /* ---------- "Open all / Close all" for each group of drop-downs ---------- */
@@ -3547,7 +3709,7 @@ var PLAYERS = [
 
   /* ---------- Back to top ---------- */
   var topBtn = $("#to-top");
-  window.addEventListener("scroll", function () { topBtn.classList.toggle("show", window.scrollY > 300); }, { passive: true });
+  window.addEventListener("scroll", function () { topBtn.classList.toggle("show", window.scrollY > 720); }, { passive: true });
   topBtn.addEventListener("click", function () {
     window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
     $(".brand").focus({ preventScroll: true });
@@ -3753,6 +3915,7 @@ var PLAYERS = [
     lbImg.src = a.getAttribute("href");
     $("#lb-full").href = lbImg.src;
     lbImg.alt = img ? img.alt : "";
+    $("#lb-caption").textContent = lbImg.alt;
     lbCount.textContent = "Photo " + (lbIndex + 1) + " of " + lbList.length;
     var multi = lbList.length > 1;
     $("#lb-prev").hidden = !multi; $("#lb-next").hidden = !multi;
@@ -3773,6 +3936,21 @@ var PLAYERS = [
   $("#lb-prev").addEventListener("click", function () { lbShow(lbIndex - 1); });
   $("#lb-next").addEventListener("click", function () { lbShow(lbIndex + 1); });
   lb.addEventListener("click", function (e) { if (e.target === lb || e.target.classList.contains("lb-inner")) lb.close(); });
+  // Leave pinch zoom and vertical scrolling to the browser.
+  var swipeStart = null;
+  lb.addEventListener("touchstart", function (event) {
+    swipeStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  lb.addEventListener("touchend", function (event) {
+    if (!swipeStart || lbList.length < 2) return;
+    var dx = event.changedTouches[0].clientX - swipeStart.clientX;
+    var dy = event.changedTouches[0].clientY - swipeStart.clientY;
+    swipeStart = null;
+    if (window.visualViewport && window.visualViewport.scale > 1) return;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      lbShow(lbIndex + (dx < 0 ? 1 : -1));
+    }
+  }, { passive: true });
   lb.addEventListener("keydown", function (e) {
     if (e.key === "ArrowLeft") lbShow(lbIndex - 1);
     if (e.key === "ArrowRight") lbShow(lbIndex + 1);
