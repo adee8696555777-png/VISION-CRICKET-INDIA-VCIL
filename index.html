@@ -10,7 +10,7 @@
      https://vcil.vercel.app below with it.
      ===================================================================== -->
 <title>Vision Cricket India League (VCIL) | Veterans Cricket 40+, 50+, 60+ | Jaipur</title>
-<meta name="description" content="Vision Cricket India League (VCIL): No Politics. No Egos. Only Fair Cricket. Veterans' cricket for 40+, 50+ and 60+ in Jaipur. See the 17–21 December fixtures, watch Season 1 replays and register for the 60+ tournament in January 2027.">
+<meta name="description" content="Vision Cricket India League (VCIL): No Politics. No Egos. Only Fair Cricket. Veterans' cricket for 40+, 50+ and 60+ in Jaipur. Explore Season 2 photos, celebrate Rajasthan Veterans and register for the Season 3 60+ pink ball tournament in January 2027.">
 <link rel="canonical" href="https://vcil.vercel.app/">
 <meta name="theme-color" content="#071739">
 
@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/vcil-2026/dsc04553.webp">
+<link rel="preload" as="image" href="images/season-2/dsc02635.webp">
 
 <script type="application/ld+json">
 {
@@ -1278,9 +1278,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   .champion-copy { flex: 1; padding: .9rem 0 .9rem 1.2rem; font: 700 1.1rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .06em; }
   .champion-copy strong { display: block; margin-bottom: .25rem; font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.04; letter-spacing: 0; color: white; text-transform: none; }
   .champion img { width: min(45%, 360px); aspect-ratio: 3 / 2; height: auto; }
-  #ev-nov > summary { position: relative; padding-right: 1.25rem; }
-  #ev-nov > summary::after { position: absolute; top: 1rem; right: 1rem; }
-  #ev-nov .sum-text > small { padding-right: 2.3rem; }
+  :is(#ev-nov, #ev-dec) > summary { position: relative; padding-right: 1.25rem; }
+  :is(#ev-nov, #ev-dec) > summary::after { position: absolute; top: 1rem; right: 1rem; }
+  :is(#ev-nov, #ev-dec) .sum-text > small { padding-right: 2.3rem; }
 /* Calendar and gallery */
 .match-centre { padding-top: clamp(2rem, 4vw, 3.5rem); margin-top: 0; }
 .match-centre .block-head { align-items: center; margin-bottom: 1.15rem; }
@@ -1299,7 +1299,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 .fx-grid .fx .champion-copy strong { font-size: 1.55rem; }
 @media (min-width: 900px) {
   .fx-grid { grid-template-columns: 1fr 1fr; }
-  .fx-grid li:first-child { grid-row: span 2; }
+.fx-grid li:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 540px) {
   .fx-grid .fx-date { width: 72px; padding-inline: .35rem; }
@@ -1342,13 +1342,73 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
   }
 }
 @media (max-width: 640px) {
-  #ev-nov .champion { flex-direction: column; gap: 0; }
-  #ev-nov .champion-copy { width: 100%; padding: .85rem 1rem; }
-  #ev-nov .champion img { width: 100%; }
-  #ev-nov > summary { padding-inline: .8rem; }
-  #ev-nov .sum-text { padding-top: .25rem; }
+  :is(#ev-nov, #ev-dec) .champion { flex-direction: column; gap: 0; }
+  :is(#ev-nov, #ev-dec) .champion-copy { width: 100%; padding: .85rem 1rem; }
+  :is(#ev-nov, #ev-dec) .champion img { width: 100%; }
+  :is(#ev-nov, #ev-dec) > summary { padding-inline: .8rem; }
+  :is(#ev-nov, #ev-dec) .sum-text { padding-top: .25rem; }
 }
-
+/* Season 2 • match photography and champions */
+.hero { background: radial-gradient(ellipse at 73% 45%, #14497d 0, transparent 52%), linear-gradient(117deg,#06132e 30%,#0a2450); }
+.hero-slides { border-radius: 1.25rem .3rem; outline: 1px solid #ffffff38; outline-offset: -1px; }
+.hero-slides::after { content: ""; position: absolute; inset: auto 0 0; height: 4px; background: linear-gradient(110deg, #ffcb58 30%, transparent 30% 31%, #e53750 31% 42%, transparent 42%); }
+.hero-kicker::before { background: #ffcb58; box-shadow: -6px 0 #e53750; }
+.match-clock { background: linear-gradient(105deg, #0e2f5c, #071730 80%); }
+.champion { background: linear-gradient(116deg, #081735, #123971); border-bottom: 3px solid #fbc453; }
+.champion-copy { color: #ffce61; }
+:is(#ev-nov, #ev-dec) .sum-text { position: relative; }
+:is(#ev-nov, #ev-dec) .sum-text::before { content: ""; float: right; width: 2.6rem; height: 2.8rem; }
+.fx-grid .fx .champion { margin-top: auto; }
+.fx-grid .fx-foot { margin-bottom: .55rem; }
+.fx-grid li:last-child .fx { background: linear-gradient(108deg,#fff,#edf4ff); }
+.fx-grid li:last-child .fx-date { background: linear-gradient(150deg,#a51648,#ce305b); }
+.fx-grid li:last-child .fx-body { align-content: center; }
+@media (min-width: 700px) {
+  .fx-grid li:last-child .fx-body { display: grid; grid-template-columns: 1fr auto; align-items: center; padding-inline: 1.7rem; }
+  .fx-grid li:last-child .fx-foot { grid-column: 2; grid-row: 1 / span 2; margin: 0; justify-content: end; }
+  .fx-grid li:last-child .fx { min-height: 114px; }
+}
+@media (min-width: 900px) and (max-width: 1099px) {
+  .fx-grid .fx-date { width: 76px; }
+  .fx-grid .fx-date .d { font-size: 1.4rem; }
+  .fx-grid .fx .champion-copy strong { font-size: 1.3rem; }
+}
+#ev-dec .next-season { display: block; margin-top: .85rem; color: #086032; font: 700 1rem/1.4 var(--font-body, sans-serif); }
+#gallery .block-head .more { color: #ffce61; }
+#season-2-photos .block-head { margin-bottom: 1.1rem; }
+.photo-filters { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+.photo-filters button { padding: .6rem 1rem; background: #0a1d3f; color: white; font: inherit; font-weight: 600; border: 1px solid #ffffff4a; border-radius: 2rem; }
+.photo-filters button:hover { border-color: #ffce61; }
+.photo-filters [aria-pressed="true"] { color: #071739; background: #ffce61; border-color: #ffce61; }
+#photo-total { margin-left: auto; font-variant-numeric: tabular-nums; color: #d4e0fa; }
+#december-album { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(.5rem,1.2vw,1rem); }
+#december-album li { grid-column: auto; }
+#december-album .g-item { border-radius: .55rem; outline: 1px solid #ffffff1f; outline-offset: -1px; }
+#december-album .g-item:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+#december-album .portrait img { object-fit: contain; }
+#december-album .g-item::after { content: "+"; font: 600 1.4rem/1 var(--font-body); position: absolute; bottom: .65rem; right: .65rem; width: 2rem; height: 2rem; background: #031530dd; display: grid; place-items: center; color: white; border-radius: 50%; opacity: 0; }
+#december-album .g-item:is(:hover,:focus-visible)::after { opacity: 1; }
+@media (max-width: 840px) {
+  #december-album { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .photo-filters button { padding: .55rem .85rem; font-size: .95rem; }
+  #photo-total { margin-left: 0; font-size: .93rem; }
+}
+@media (max-width: 540px) {
+  .photo-filters { display: grid; grid-template-columns: 1fr 1fr; }
+  #photo-total { grid-column: 1 / -1; }
+  #december-album .g-item { aspect-ratio: 3 / 2; }
+  .lb-prev, .lb-next { top: auto; bottom: 1.25rem; transform: none; }
+  .lb-count { bottom: 1.8rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise-in { from { opacity: .65; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @keyframes photo-in { from { opacity: .65; transform: scale(.985); } to { opacity: 1; transform: none; } }
+  .photo-arrival { animation: rise-in .45s ease-out; }
+  .photo-filters button, #december-album .g-item::after { transition: background-color .22s, color .22s, opacity .22s; }
+  .lightbox[open] #lb-img.loaded { animation: photo-in .23s ease-out; }
+  .hero-slides img { transition: opacity .8s ease, transform 8s ease-out; }
+  .hero-slides img.is-active { transform: scale(1.025); }
+}
 @media (max-width: 1350px) {
   .site-header .fab-wa { position: static; margin-left: auto; width: 44px; height: 44px; flex: none; }
   .site-header .fab-wa svg { width: 23px; height: 23px; }
@@ -1404,7 +1464,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
      ===================================================================== -->
 <div class="topstrip">
   <div class="wrap">
-    <a class="next-up" href="#events" id="next-up"><b>Next up</b><span id="next-up-text">Season 2 &middot; 50+ National Tournament &middot; 17&ndash;21 December 2026 &middot; Jaipur</span></a>
+    <a class="next-up" href="#ev-jan" id="next-up"><b>Next up</b><span id="next-up-text">Season 3 &middot; 60+ Pink Ball Tournament &middot; 9&ndash;12 January 2027 &middot; Jaipur</span></a>
     <div class="topstrip-links">
       <a href="#" data-action="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>+91 86965 55777</a>
       <a href="#" data-action="whatsapp" data-msg="Hello VCIL, I'd like to know more about the league."><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
@@ -1476,18 +1536,18 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
           <p class="hero-lead">No Politics. No Egos. Only Fair Cricket.<br>For players aged 40+, 50+ and 60+.</p>
           <div class="btn-row">
             <a class="btn btn-red" href="#register">60+ registration</a>
-            <a class="btn btn-ghost" href="#sched-dec">December fixtures</a>
+<a class="btn btn-ghost" href="#season-2-photos">Season 2 photos</a>
           </div>
         </div>
-        <figure class="hero-gallery" aria-label="Season 1 highlights">
+        <figure class="hero-gallery" aria-label="Season 2 highlights">
           <div class="hero-slides">
-            <img class="is-active" src="images/vcil-2026/dsc04553.webp" alt="Garuda Bengaluru lift the Season 1 trophy" fetchpriority="high">
-            <img data-src="images/vcil-2026/dsc08510.webp" alt="Players gather for a team huddle" aria-hidden="true">
-            <img data-src="images/vcil-2026/dsc08599.webp" alt="Both sides line up before a match" aria-hidden="true">
-            <img data-src="images/vcil-2026/dsc04570.webp" alt="Garuda Bengaluru pose with the trophy" aria-hidden="true">
+<img class="is-active" src="images/season-2/dsc02635.webp" alt="Players form a huddle before taking the field" fetchpriority="high">
+<img data-src="images/season-2/dsc08981.webp" alt="The teams exchange handshakes in the afternoon sun" aria-hidden="true">
+<img data-src="images/season-2/dsc02817.webp" alt="Players from both sides gather under the open sky" aria-hidden="true">
+<img data-src="images/season-2/dsc09071.webp" alt="An award recipient raises his fist in celebration" aria-hidden="true">
           </div>
           <figcaption>
-            <a class="gallery-caption" href="#photos">Season 1 gallery &nearr;</a>
+            <a class="gallery-caption" href="#season-2-photos">Season 2 gallery &rarr;</a>
             <div class="slide-controls" hidden>
               <button type="button" class="previous" aria-label="Previous highlight"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
               <button type="button" id="slide-toggle" aria-label="Pause slideshow" aria-pressed="false"></button>
@@ -1500,9 +1560,9 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     <div class="match-clock">
       <div class="scoreboard wrap" aria-labelledby="cd-title">
         <div>
-          <p class="scoreboard-title" id="cd-title">Season 2 starts in</p>
-          <p class="visually-hidden" id="cd-sr">Season 2 starts on 17 December 2026 in Jaipur.</p>
-          <p class="scoreboard-foot" id="cd-foot">Thursday 17 December 2026, Jaipur</p>
+          <p class="scoreboard-title" id="cd-title">Season 3 starts in</p>
+          <p class="visually-hidden" id="cd-sr">Season 3 starts on 9 January 2027 in Jaipur.</p>
+          <p class="scoreboard-foot" id="cd-foot">Saturday 9 January 2027, Jaipur</p>
         </div>
         <div class="scoreboard-grid" id="countdown" aria-hidden="true">
           <div class="tile"><span class="tile-num" data-cd="days">--</span><span class="tile-label">Days</span></div>
@@ -1521,7 +1581,7 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <a class="fx" href="#ev-nov">
           <div class="fx-date"><span class="d">13&ndash;15</span><span class="m">Nov</span><span class="y">2026</span></div>
           <div class="fx-body">
-            <h3>50+ T20 Season 1</h3>
+<h3>Season 1 &middot; 50+ T20</h3>
             <span class="fx-meta">T20 &middot; 5 teams &middot; 2 grounds, Jaipur</span>
             <span class="fx-foot"><span class="status" data-status="t20">Completed</span><span class="status closed" data-registration="t20">Registration closed</span></span>
                 <span class="champion">
@@ -1537,7 +1597,11 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
           <div class="fx-body">
             <h3>Season 2 &middot; 50+ National</h3>
             <span class="fx-meta">40 overs &middot; 4 teams &middot; 4 grounds, Jaipur</span>
-            <span class="fx-foot"><span class="status" data-status="dec">Upcoming</span><span class="status closed" data-registration="dec">Registration closed</span></span>
+            <span class="fx-foot"><span class="status" data-status="dec">Completed</span><span class="status closed" data-registration="dec">Registration closed</span></span>
+<span class="champion">
+<span class="champion-copy"><strong>Rajasthan Veterans</strong>Season 2 champions</span>
+<img src="images/season-2/dsc09062-sm.webp" width="1080" height="720" loading="lazy" alt="Rajasthan Veterans lift the Season 2 trophy in Jaipur">
+</span>
           </div>
         </a>
       </li>
@@ -1555,12 +1619,13 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
 
     <ul class="stats" aria-label="VCIL in numbers">
       <li class="stat glass wide"><span class="stat-num"><span data-count="400">400</span><em>+</em></span><span class="stat-label">Members in our WhatsApp community</span></li>
-      <li class="stat glass"><span class="stat-num"><span data-count="5">5</span></span><span class="stat-label">Teams in Season 1</span></li>
+      <li class="stat glass"><span class="stat-num"><span data-count="2">2</span></span><span class="stat-label">Seasons completed</span></li>
       <li class="stat glass"><span class="stat-num"><span data-count="3">3</span></span><span class="stat-label">Tournaments announced</span></li>
       <li class="stat glass"><span class="stat-num"><span data-count="3">3</span></span><span class="stat-label">Age categories: 40+, 50+, 60+</span></li>
       <li class="stat glass"><span class="stat-num">2026</span><span class="stat-label">Founded in Jaipur</span></li>
     </ul>
-      <nav class="season-links" aria-label="Season 1 highlights">
+      <nav class="season-links" aria-label="VCIL highlights">
+<a href="#season-2-photos">Season 2 photos</a>
         <a href="#photos">Season 1 photos</a>
         <a href="#replays">Match replays</a>
         <a href="#media-coverage">Media coverage</a>
@@ -1687,7 +1752,13 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         </details>
 
         <details class="acc card ev pink" id="ev-dec">
-          <summary><span class="sum-text">Season 2 – National 50+ Veterans Tournament<small>40 overs &middot; 17&ndash;21 December 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="dec">Upcoming</span><span class="status closed" data-registration="dec">Registration closed</span></span></span></summary>
+          <summary><span class="sum-text">Season 2 – National 50+ Veterans Tournament<small>40 overs &middot; 17&ndash;21 December 2026 &middot; Jaipur</small><span class="sum-pills"><span class="status" data-status="dec">Completed</span><span class="status closed" data-registration="dec">Registration closed</span></span>
+<span class="champion">
+<span class="champion-copy"><strong>Rajasthan Veterans</strong>Season 2 champions</span>
+<img src="images/season-2/dsc09062-sm.webp" width="1080" height="720" loading="lazy" alt="Rajasthan Veterans lift the Season 2 trophy in Jaipur">
+</span>
+<span class="next-season" data-jan-open>Season 3 registrations are open for players aged 60+.</span>
+</span></summary>
           <div class="acc-body">
             <dl class="facts">
               <dt>Category</dt><dd>50+</dd>
@@ -1695,9 +1766,11 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
                 <dt>Venues</dt><dd>TAILOR Ground, Signature Ground, Ranveer Cricket Ground, Sony Cricket Ground, Jaipur</dd>
                 <dt>Teams</dt><dd>Western Warriors, Karnataka, Rajasthan Veterans, Jharkhand Warriors</dd>
             </dl>
-            <p class="event-extra"><strong>19 December:</strong> One-day local Jaipur city tour. Entry fees, tolls and food on the tour are self-paid.</p>
+<p class="event-extra">Rajasthan Veterans won the Season 2 National 50+ Veterans Tournament in Jaipur on 21 December 2026.</p>
             <div class="btn-row">
-                <a class="btn btn-red" href="#sched-dec">December fixtures</a>
+<a class="btn btn-red" href="#season-2-photos">Season 2 photos</a>
+<a class="btn btn-outline" href="#register" data-jan-open>Register for Season 3</a>
+<a class="btn btn-outline" href="#sched-dec">December fixtures</a>
               <a class="btn btn-outline" href="#fees">What's included</a>
             </div>
           </div>
@@ -2337,13 +2410,14 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
      TAB 3: GALLERY (videos + photos)
      ##################################################################### -->
 <section class="page" id="gallery" data-title="Gallery" aria-labelledby="gallery-title">
-    <header class="page-hero" style="--hero-img:url('images/vcil-2026/dsc08510.webp')">
+    <header class="page-hero" style="--hero-img:url('images/season-2/dsc08981.webp')">
     <div class="wrap">
       <p class="crumbs"><a href="#home">Home</a><span aria-hidden="true">/</span><span>Gallery</span></p>
       <h1 id="gallery-title">Gallery</h1>
-        <p class="lead">Season 1 &middot; 50+ T20 &middot; Jaipur, 13&ndash;15 November 2026</p>
+<p class="lead">Match days, team portraits and trophy celebrations from Jaipur.</p>
       <nav class="subnav" aria-label="On this page">
-          <a href="#photos">Photos</a>
+<a href="#season-2-photos">Season 2 Photos</a>
+<a href="#photos">Season 1 Photos</a>
           <a href="#replays">Match replays</a>
           <a href="#media-coverage">Media coverage</a>
           <a href="#videos">More videos</a>
@@ -2351,9 +2425,160 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
     </div>
   </header>
 
+<div class="block" id="season-2-photos">
+<div class="wrap">
+<div class="block-head">
+<div><h2>Season 2 Photos</h2><span class="seam" aria-hidden="true"></span>
+<p>National 50+ Veterans Tournament &middot; Jaipur &middot; 17&ndash;21 December 2026</p></div>
+<a class="more" href="#ev-dec">Season 2 champions &rarr;</a>
+</div>
+<div class="photo-filters" role="group" aria-label="Filter Season 2 photos" hidden>
+<button type="button" data-filter="all" aria-pressed="true">All photos</button>
+<button type="button" data-filter="f" aria-pressed="false">Match day</button>
+<button type="button" data-filter="t" aria-pressed="false">Teams</button>
+<button type="button" data-filter="a" aria-pressed="false">Awards</button>
+<span id="photo-total" role="status">66 photos</span>
+</div>
+<ul class="season-photos" id="december-album">
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02635.webp" data-lb="season-two">
+<img src="images/season-2/dsc02635-sm.webp" alt="Players form a huddle before taking the field" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09071.webp" data-lb="season-two">
+<img src="images/season-2/dsc09071-sm.webp" alt="An award recipient raises his fist in celebration" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02817.webp" data-lb="season-two">
+<img src="images/season-2/dsc02817-sm.webp" alt="Players from both sides gather under the open sky" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc08981.webp" data-lb="season-two">
+<img src="images/season-2/dsc08981-sm.webp" alt="The teams exchange handshakes in the afternoon sun" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc08999.webp" data-lb="season-two">
+<img src="images/season-2/dsc08999-sm.webp" alt="Trophies, medals and caps lined up for the prize ceremony" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09075.webp" data-lb="season-two">
+<img src="images/season-2/dsc09075-sm.webp" alt="Trophy winners gather with an organiser" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02575.webp" data-lb="season-two">
+<img src="images/season-2/dsc02575-sm.webp" alt="Players and officials meet on the outfield in Jaipur" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02578.webp" data-lb="season-two">
+<img src="images/season-2/dsc02578-sm.webp" alt="A VCIL organiser addresses players before the match" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02587.webp" data-lb="season-two">
+<img src="images/season-2/dsc02587-sm.webp" alt="Players applaud as guests arrive at the ground" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02589.webp" data-lb="season-two">
+<img src="images/season-2/dsc02589-sm.webp" alt="A cricketer arrives carrying his kit" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02590.webp" data-lb="season-two">
+<img src="images/season-2/dsc02590-sm.webp" alt="A handshake at the boundary before play" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02602.webp" data-lb="season-two">
+<img src="images/season-2/dsc02602-sm.webp" alt="The captains join the umpire at the crease for the toss" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02603.webp" data-lb="season-two">
+<img src="images/season-2/dsc02603-sm.webp" alt="Captains and umpire on the pitch after the toss" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02617.webp" data-lb="season-two">
+<img src="images/season-2/dsc02617-sm.webp" alt="Team photograph with the organisers before the match" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02629.webp" data-lb="season-two">
+<img src="images/season-2/dsc02629-sm.webp" alt="Players and guests line up for a group photograph" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc02659.webp" data-lb="season-two">
+<img src="images/season-2/dsc02659-sm.webp" alt="The bowler follows through as the batter watches from the non-striker’s end" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02665.webp" data-lb="season-two">
+<img src="images/season-2/dsc02665-sm.webp" alt="A player stretches by the boundary during a break" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc02690.webp" data-lb="season-two">
+<img src="images/season-2/dsc02690-sm.webp" alt="A player watches the match from the sidelines" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc02691.webp" data-lb="season-two">
+<img src="images/season-2/dsc02691-sm.webp" alt="A batter adjusts his gloves beside the boundary" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc02713.webp" data-lb="season-two">
+<img src="images/season-2/dsc02713-sm.webp" alt="A padded batter walks out carrying a green bat" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc02714.webp" data-lb="season-two">
+<img src="images/season-2/dsc02714-sm.webp" alt="A batter in white walks across the outfield" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02720.webp" data-lb="season-two">
+<img src="images/season-2/dsc02720-sm.webp" alt="The presentation party with framed awards" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02725.webp" data-lb="season-two">
+<img src="images/season-2/dsc02725-sm.webp" alt="Both teams gather on the field for the presentation" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02731.webp" data-lb="season-two">
+<img src="images/season-2/dsc02731-sm.webp" alt="Organisers and guests applaud the players" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02736.webp" data-lb="season-two">
+<img src="images/season-2/dsc02736-sm.webp" alt="The presentation party welcomes the teams" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02741.webp" data-lb="season-two">
+<img src="images/season-2/dsc02741-sm.webp" alt="A player receives a framed award on the outfield" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02743.webp" data-lb="season-two">
+<img src="images/season-2/dsc02743-sm.webp" alt="A cricketer in a navy cap accepts his award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02750.webp" data-lb="season-two">
+<img src="images/season-2/dsc02750-sm.webp" alt="A player in a white cap receives a framed memento" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02758.webp" data-lb="season-two">
+<img src="images/season-2/dsc02758-sm.webp" alt="A cricketer poses with his award and the organisers" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02760.webp" data-lb="season-two">
+<img src="images/season-2/dsc02760-sm.webp" alt="A player in glasses receives a framed memento" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02776.webp" data-lb="season-two">
+<img src="images/season-2/dsc02776-sm.webp" alt="A smiling player displays his award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02778.webp" data-lb="season-two">
+<img src="images/season-2/dsc02778-sm.webp" alt="A player in a green-trimmed cap poses with his award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02781.webp" data-lb="season-two">
+<img src="images/season-2/dsc02781-sm.webp" alt="The full squad poses with the organisers in Jaipur" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02784.webp" data-lb="season-two">
+<img src="images/season-2/dsc02784-sm.webp" alt="Players and guests gather for a team photograph" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02787.webp" data-lb="season-two">
+<img src="images/season-2/dsc02787-sm.webp" alt="The team poses with the presentation party on the outfield" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02796.webp" data-lb="season-two">
+<img src="images/season-2/dsc02796-sm.webp" alt="Organisers stand beside the awards table" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02798.webp" data-lb="season-two">
+<img src="images/season-2/dsc02798-sm.webp" alt="Two lines of players face each other on the outfield" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02804.webp" data-lb="season-two">
+<img src="images/season-2/dsc02804-sm.webp" alt="A cricketer in orange-trimmed whites receives a framed award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02806.webp" data-lb="season-two">
+<img src="images/season-2/dsc02806-sm.webp" alt="A player receives a memento beside the pavilion" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02812.webp" data-lb="season-two">
+<img src="images/season-2/dsc02812-sm.webp" alt="A player in a yellow cap poses with his award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02814.webp" data-lb="season-two">
+<img src="images/season-2/dsc02814-sm.webp" alt="Players greet a guest beside the pavilion" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc02821.webp" data-lb="season-two">
+<img src="images/season-2/dsc02821-sm.webp" alt="Players and organisers share a laugh near the boundary" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02825.webp" data-lb="season-two">
+<img src="images/season-2/dsc02825-sm.webp" alt="The squad poses with the organisers after play" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02828.webp" data-lb="season-two">
+<img src="images/season-2/dsc02828-sm.webp" alt="Group photograph on the Jaipur outfield" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc02842.webp" data-lb="season-two">
+<img src="images/season-2/dsc02842-sm.webp" alt="Players and guests gather beside the ground" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc02846.webp" data-lb="season-two">
+<img src="images/season-2/dsc02846-sm.webp" alt="A plaque is presented to a player in orange-trimmed whites" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc08682.webp" data-lb="season-two">
+<img src="images/season-2/dsc08682-sm.webp" alt="Two players in whites pose together before play" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item portrait" href="images/season-2/dsc08696.webp" data-lb="season-two">
+<img src="images/season-2/dsc08696-sm.webp" alt="A helmeted batter heads across the ground" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc08975.webp" data-lb="season-two">
+<img src="images/season-2/dsc08975-sm.webp" alt="Players embrace after the match" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="f"><a class="g-item" href="images/season-2/dsc09003.webp" data-lb="season-two">
+<img src="images/season-2/dsc09003-sm.webp" alt="Players gather near the presentation area after play" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09029.webp" data-lb="season-two">
+<img src="images/season-2/dsc09029-sm.webp" alt="Players hold their awards in front of the tournament banner" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09030.webp" data-lb="season-two">
+<img src="images/season-2/dsc09030-sm.webp" alt="Team members pose with their individual awards" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09031.webp" data-lb="season-two">
+<img src="images/season-2/dsc09031-sm.webp" alt="The team gathers for a trophy presentation" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09047.webp" data-lb="season-two">
+<img src="images/season-2/dsc09047-sm.webp" alt="The squad and guests pose with their awards" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09054.webp" data-lb="season-two">
+<img src="images/season-2/dsc09054-sm.webp" alt="A cricketer in a green cap accepts a silver trophy" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09055.webp" data-lb="season-two">
+<img src="images/season-2/dsc09055-sm.webp" alt="Rajasthan Veterans with the champions board and individual awards" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09065.webp" data-lb="season-two">
+<img src="images/season-2/dsc09065-sm.webp" alt="A player in a red cap receives a gold cup" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item portrait" href="images/season-2/dsc09078.webp" data-lb="season-two">
+<img src="images/season-2/dsc09078-sm.webp" alt="A player poses with a trophy beside the VCIL crest" loading="lazy" decoding="async" width="480" height="720"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09081.webp" data-lb="season-two">
+<img src="images/season-2/dsc09081-sm.webp" alt="A player in a cream sweater receives his award" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09085.webp" data-lb="season-two">
+<img src="images/season-2/dsc09085-sm.webp" alt="Guests display their awards at the closing ceremony" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09089.webp" data-lb="season-two">
+<img src="images/season-2/dsc09089-sm.webp" alt="Two recipients pose with their trophies" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc09095.webp" data-lb="season-two">
+<img src="images/season-2/dsc09095-sm.webp" alt="Players and guests gather behind a row of trophies" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09101.webp" data-lb="season-two">
+<img src="images/season-2/dsc09101-sm.webp" alt="Four players display their individual trophies" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="a"><a class="g-item" href="images/season-2/dsc09107.webp" data-lb="season-two">
+<img src="images/season-2/dsc09107-sm.webp" alt="Trophy winners pose with an organiser at the presentation" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc09111.webp" data-lb="season-two">
+<img src="images/season-2/dsc09111-sm.webp" alt="Guests and organisers gather behind the awards" loading="lazy" decoding="async" width="720" height="480"></a></li>
+<li data-category="t"><a class="g-item" href="images/season-2/dsc09113.webp" data-lb="season-two">
+<img src="images/season-2/dsc09113-sm.webp" alt="A group photograph beside the VCIL banner at the close of Season 2" loading="lazy" decoding="async" width="720" height="480"></a></li>
+</ul>
+</div>
+</div>
+
     <div class="block" id="photos">
       <div class="wrap">
-        <div class="block-head"><div><h2>Season 1 photos</h2><span class="seam" aria-hidden="true"></span></div></div>
+        <div class="block-head"><div><h2>Season 1 Photos</h2><span class="seam" aria-hidden="true"></span><p>50+ T20 &middot; Jaipur &middot; 13&ndash;15 November 2026</p></div><a class="more" href="#season-2-photos">Season 2 photos &uarr;</a></div>
         <ul class="season-photos">
           <li><a class="g-item" href="images/vcil-2026/dsc04570.webp" data-lb="season-one">
             <img src="images/vcil-2026/dsc04570-sm.webp" alt="Garuda Bengaluru with the Season 1 trophy in Jaipur" loading="lazy" width="720" height="480">
@@ -2728,8 +2953,8 @@ a.doc-card:hover { box-shadow: 0 0 0 3px var(--gold), var(--shadow); color: var(
         <details class="acc card"><summary><span class="sum-text">Who can play in VCIL?</span></summary><div class="acc-body"><p>VCIL is for veteran cricketers in three categories: 40+, 50+ and 60+. Whatever your experience or skill level, there is a place for you on our field.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">I haven't played properly in years. Can I still join?</span></summary><div class="acc-body"><p>Yes. VCIL was built for players who put cricket aside for careers, families and responsibilities.</p></div></details>
         <details class="acc card"><summary><span class="sum-text">Is it casual or competitive?</span></summary><div class="acc-body"><p>Both. The cricket is competitive and fair, and it is played in the spirit of friendship, fitness and sportsmanship.</p></div></details>
-        <details class="acc card"><summary><span class="sum-text">Which tournaments are coming up?</span></summary><div class="acc-body"><ul>
-          <li>Season 2, the national 50+ tournament, runs from 17 to 21 December 2026 in Jaipur. Registration is closed. <a href="#sched-dec">See all eight fixtures</a>.</li>
+        <details class="acc card"><summary><span class="sum-text">Who won Season 2 and when is Season 3?</span></summary><div class="acc-body"><ul>
+<li>Rajasthan Veterans won Season 2 in Jaipur on 21 December 2026. <a href="#season-2-photos">View Season 2 photos</a>.</li>
           <li>Season 3, the 60+ pink ball tournament, runs from 9 to 12 January 2027 in Jaipur. <a href="#ev-jan">View tournament details</a>.</li>
         </ul></div></details>
         <details class="acc card"><summary><span class="sum-text">How much does it cost to take part?</span></summary><div class="acc-body"><p>Registration is free for the first year. For team entry and player fees, message us on WhatsApp. What each tournament includes is listed under <a href="#fees">What's included</a>.</p></div></details>
@@ -3513,6 +3738,7 @@ var PLAYERS = [
   });
   tours.forEach(function (x) {
     var accepting = registrationAvailable(x.t);
+if (x.t.key === "jan") $$("[data-jan-open]").forEach(function (node) { node.hidden = !accepting; });
     $$('[data-registration="' + x.t.key + '"]').forEach(function (badge) {
       badge.textContent = accepting ? "Registration open" : "Registration closed";
       badge.classList.toggle("open", accepting);
@@ -3907,11 +4133,40 @@ var PLAYERS = [
     });
   });
 
+/* Each season has its own viewer. Keep the selected category when paging through December. */
+var photoTools = $(".photo-filters"), decemberPhotos = $$("#december-album li");
+photoTools.hidden = false;
+$$("button[data-filter]", photoTools).forEach(function (button) {
+  button.addEventListener("click", function () {
+    var key = button.dataset.filter, count = 0;
+    $$("button[data-filter]", photoTools).forEach(function (other) {
+      other.setAttribute("aria-pressed", other === button ? "true" : "false");
+    });
+    decemberPhotos.forEach(function (item) {
+      item.hidden = key !== "all" && key !== item.dataset.category;
+      if (!item.hidden) count++;
+    });
+    $("#photo-total").textContent = count + (count === 1 ? " photo" : " photos");
+  });
+});
+if (!reduceMotion && "IntersectionObserver" in window) {
+  var photoObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("photo-arrival");
+      photoObserver.unobserve(entry.target);
+    });
+  }, { threshold: .06 });
+  $$(".season-photos li, .fx-grid li").forEach(function (item) { photoObserver.observe(item); });
+}
+
   /* ---------- Photo viewer (gallery and team posters) ---------- */
   var lb = $("#lightbox"), lbImg = $("#lb-img"), lbCount = $("#lb-count"), lbList = [], lbIndex = 0, lbLast = null;
+lbImg.addEventListener("load", function () { lbImg.classList.add("loaded"); });
   function lbShow(i) {
     lbIndex = (i + lbList.length) % lbList.length;
     var a = lbList[lbIndex], img = $("img", a);
+lbImg.classList.remove("loaded");
     lbImg.src = a.getAttribute("href");
     $("#lb-full").href = lbImg.src;
     lbImg.alt = img ? img.alt : "";
@@ -3924,7 +4179,7 @@ var PLAYERS = [
     a.addEventListener("click", function (e) {
       if (typeof lb.showModal !== "function") return;
       e.preventDefault();
-      lbList = $$('a[data-lb="' + a.getAttribute("data-lb") + '"]');
+      lbList = $$('a[data-lb="' + a.getAttribute("data-lb") + '"]').filter(function (link) { return !link.closest("[hidden]"); });
       lbLast = a;
       lbShow(lbList.indexOf(a));
       lb.showModal();
